@@ -6,10 +6,10 @@
   nodig voor 10 procentpunt meer dagdoelen: 267 deelnemers
   nodig voor 16 procentpunt meer dagdoelen: 104 deelnemers
 
-== 2. Terugkeer in juni, lat 25%, beloonde arm (35% van de deelnemers is voorjaarsactief) ==
-  300 deelnemers -> 52 voorjaarsactieven; 95%-interval rond de lat 14%-39%; haalt de lat bij ware waarde 20%: 23%, 25%: 55%, 30%: 83%, 35%: 95%
-  550 deelnemers -> 96 voorjaarsactieven; 95%-interval rond de lat 17%-35%; haalt de lat bij ware waarde 20%: 14%, 25%: 54%, 30%: 88%, 35%: 99%
-  800 deelnemers -> 140 voorjaarsactieven; 95%-interval rond de lat 18%-33%; haalt de lat bij ware waarde 20%: 9%, 25%: 53%, 30%: 92%, 35%: 100%
+== 2. Terugkeer in juni, lat 25%, alle voorjaarsactieven (35% van de deelnemers) ==
+  300 deelnemers -> 105 voorjaarsactieven; 95%-interval rond de lat 18%-35%; haalt de lat bij ware waarde 20%: 9%, 25%: 47%, 30%: 86%, 35%: 98%
+  550 deelnemers -> 192 voorjaarsactieven; 95%-interval rond de lat 19%-32%; haalt de lat bij ware waarde 20%: 5%, 25%: 53%, 30%: 95%, 35%: 100%
+  800 deelnemers -> 280 voorjaarsactieven; 95%-interval rond de lat 20%-30%; haalt de lat bij ware waarde 20%: 2%, 25%: 52%, 30%: 97%, 35%: 100%
 
 == 3. Fraudesteekproef van 240 unieke accounts (6 weken x 40) ==
   hoogstens 5 fraudeurs; haalt de grens bij ware fraude 1%: 97%, 2%: 65%, 3%: 27%
@@ -21,10 +21,25 @@
 
 == 5. Beloningsbudget gelijk aan het verkochte product ==
   contract van 500 seats: EUR 1350 per periode, min EUR 300 verenigingsprijs, gedeeld door 150 actieven = EUR 7.00 per actieve student per periode
-  800 deelnemers: 140 actieven x EUR 7 x 2 periodes = EUR 1960 (plafond EUR 2.000); vijf verenigingen x EUR 300 x 2 = EUR 3000
+  verenigingen 5 x EUR 300 x 2 = 3000; voorjaar beloonde arm hoogstens EUR 5 pp, voorraad 1000 (200 volledige verdieners); vast tegoed 400 x EUR 5 = 2000; juni 280 actieven x EUR 7 = 1960 (plafond 2000); samen 8000
 
 == 6. Begroting ==
-  totaal 560000 {'team': 391500, 'juridisch': 45000, 'onderzoek': 8000, 'campus': 50000, 'gratis_laag': 13500, 'pilotbeloningen': 5000, 'infra': 21000, 'pilotbeheerder': 7500, 'buffer': 18500} buffer 3.3%
-  maand 1-6: 150300; restant tranche 1: 49700; met EUR 180.000: 229700
-  maand 7-21 zonder native, ongewijzigd: 304700; beperkte tranche: 221400; onbegroot 8300
+  totaal 560000 {'team': 391500, 'juridisch': 45000, 'onderzoek': 8000, 'campus': 50000, 'gratis_laag': 13500, 'pilotbeloningen': 8000, 'infra': 21000, 'pilotbeheerder': 7500, 'buffer': 15500} buffer 2.8%
+  maand 1-6: 153300; restant tranche 1: 46700; met EUR 180.000: 226700
+  maand 7-21 zonder native, ongewijzigd: 301700; beperkte tranche: 221400; onbegroot 5300
   2.500 seats dekken 27% van de kosten bij een beperkte tranche; break-even 9320 seats (EUR 36) of 16675 (EUR 24)
+
+== 7. Vals alarm over de hele looptijd en bij de vergelijking tussen de armen (weken onafhankelijk, 1% normaal) ==
+  100 wekelijks actieven: twee weken op rij 2% of meer, in 15 weken 57%
+  200 wekelijks actieven: twee weken op rij 2% of meer, in 15 weken 23%
+  300 wekelijks actieven: twee weken op rij 2% of meer, in 15 weken 9%
+  40 per arm: meer dan twee keer zoveel -> per week 22%, twee op rij in 4 weken 13%; met minstens 3 personen in de beloonde arm 0.0%
+  70 per arm: meer dan twee keer zoveel -> per week 26%, twee op rij in 4 weken 17%; met minstens 3 personen in de beloonde arm 0.2%
+  100 per arm: meer dan twee keer zoveel -> per week 26%, twee op rij in 4 weken 17%; met minstens 3 personen in de beloonde arm 1.0%
+  150 per arm: meer dan twee keer zoveel -> per week 24%, twee op rij in 4 weken 15%; met minstens 3 personen in de beloonde arm 3.4%
+
+== 8. D7-lat 25% op de beloonde arm ==
+  75 deelnemers: haalt de lat bij ware waarde 20%: 16%, 25%: 52%, 30%: 84%, 35%: 97%
+  100 deelnemers: haalt de lat bij ware waarde 20%: 13%, 25%: 54%, 30%: 89%, 35%: 99%
+  150 deelnemers: haalt de lat bij ware waarde 20%: 7%, 25%: 49%, 30%: 91%, 35%: 100%
+  2.500 seats bij EUR 24: 15% van de kosten

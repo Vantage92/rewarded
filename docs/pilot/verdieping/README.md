@@ -1,6 +1,6 @@
 # Verdieping: kan deze pilot de vragen beantwoorden waar het geld aan hangt?
 
-*28 december 2026. Voorstel aan de founder; er is nog niets besloten en de voorregistratie, het businessplan en de pitch zijn niet aangepast. Rekenwerk: `besluitregels.py`, uitvoer in `uitkomst.txt`.*
+*28 december 2026. De founder keurde het voorstel in §4 dezelfde dag goed. De geldende uitwerking staat in `docs/pilot/besluit-voorjaarspilot.md`; bij verschil geldt dat besluit. Hieronder staat de analyse zoals ze was toen er nog gekozen moest worden. Rekenwerk: `besluitregels.py`, uitvoer in `uitkomst.txt`.*
 
 ## Conclusie
 
