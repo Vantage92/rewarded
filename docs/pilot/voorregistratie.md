@@ -1,6 +1,6 @@
 # Rewarded — Voorregistratie gesloten pilot (concept, voorjaarspilot 2027)
 
-*Concept van 28 december 2026. Bindend kader: `docs/pilot/besluit-voorjaarspilot.md`, versie 1.2 (verder: het besluit). Rekenwerk: `docs/pilot/verdieping/voorjaarspilot.py`, uitvoer in `uitkomst-voorjaarspilot.txt`. Parameters van de app: `docs/research/05-productspecificatie.md` (spec). De spec, de DPIA en de juridische concepten gaan nog uit van een oudere opzet. Bij verschil geldt het besluit, en daarna dit document.*
+*Concept van 28 december 2026. Bindend kader: `docs/pilot/besluit-voorjaarspilot.md`, versie 1.3 (verder: het besluit). Rekenwerk: `docs/pilot/verdieping/voorjaarspilot.py`, uitvoer in `uitkomst-voorjaarspilot.txt`. Parameters van de app: `docs/research/05-productspecificatie.md` (spec). De spec, de DPIA en de juridische concepten gaan nog uit van een oudere opzet. Bij verschil geldt het besluit, en daarna dit document.*
 
 *De founder legt dit document uiterlijk 1 maart 2027 vast. **[U]** Daarna wijzigt niets zonder een gedateerde, gemotiveerde regel in het wijzigingslog. Na de eerste registratie wijzigen H1, het analysemodel, de drempels van (a)–(d) en de stopregels niet meer. Wijkt een analyse toch af, dan rapporteren we beide versies en beslist de vastgelegde versie (lezing).*
 
@@ -29,7 +29,7 @@ De pilot toetst niet of gedrag blijft staan als de beloning stopt. We beschrijve
 
 | Besluit | Wanneer | Waarop |
 |---|---|---|
-| **Start** | 8 maart of 22 maart 2027 (§3.5) **[U]** | Alle poorten dicht (§3.3), en op 1 maart minstens één geldige intentieverklaring (§5.3) |
+| **Start** | 8 maart of 22 maart 2027 (§3.5) **[B]** | Alle poorten dicht (§3.3), en op 1 maart minstens één geldige intentieverklaring (§5.3) |
 | **Lanceringsbesluit** | Uiterlijk 3 mei 2027 **[U]** | De maten in §5, na T van de laatste kalender en na de prijscontrole. Daarna hoogstens een gecontroleerde uitbreiding op uitnodiging |
 | **Bedrijfsbesluit** | 5 – 15 juli 2027 **[U]** | De voorwaarden (a)–(d) en de stopregels (§6) |
 
@@ -297,7 +297,7 @@ Het principe is **[B]**: één duidelijke collectieve prijs per vereniging en ee
 
 | Post | Bedrag | Regel |
 |---|---|---|
-| Verenigingsprijs | **€3.000** | €300 per vereniging per periode. Vijf verenigingen, twee periodes |
+| Verenigingsprijs | **€3.000** | €300 per vereniging per periode **[B]**. Vijf verenigingen, twee periodes |
 | Catalogus beloonde arm, tot en met T | **€1.000** | Hoogstens €5 per persoon. Genoeg voor 200 deelnemers die het maximum halen. Is de post op, dan vult de buffer aan met hoogstens €1.000. Zo krijgt iedereen die €5 verdient ze ook |
 | Vast tegoed niet-beloonde arm, na T | **€2.000** | €5 per persoon, voor hoogstens 400 deelnemers |
 | Catalogus van T + 1 tot en met J, alle deelnemers | **€2.000** | €7 per voorjaarsactieve deelnemer (berekening in het besluit, §4) |
@@ -308,7 +308,7 @@ De beloningen van 16- en 17-jarigen tot en met T kosten hoogstens €250. Ze kom
 **Verenigingsprijs.**
 
 - Elke vereniging die de drempel haalt, krijgt dezelfde prijs in natura. De drempel is 25% deelname (werkhypothese uit de challengevoorwaarden).
-- Er is geen hoofdprijs. De ranglijst blijft bestaan. De score telt gehaalde dagdoelen, geen punten.
+- Er is geen hoofdprijs **[B]**. De ranglijst blijft bestaan. De score telt gehaalde dagdoelen, geen punten.
 - Een zesde vereniging kan alleen meedoen als €600 extra vooraf gedekt is.
 - De conceptvoorwaarden (A6, A13) begrenzen de drempelprijs op €75. De €300 is nieuw en moet naar de advocaat. Zonder positief antwoord op 1 maart geldt hoogstens €75.
 
@@ -650,7 +650,7 @@ Naast de poorten (§3.3) en de bouwlijst (§9.3) is dit open. Waar het besluit g
 - §4 H1, §5.1 en §10: "D7 ook per registratieweekdag" geschrapt; de founder koos dag 6–8 in plaats daarvan (G-S8).
 - §10: de deelnamegraad per vereniging (KPI) uitdrukkelijk onderscheiden van de challengescore uit challengevoorwaarden A4.1.
 
-**Voorjaarspilot, 28 december 2026.** Volledig herschreven volgens `docs/pilot/besluit-voorjaarspilot.md`, versie 1.2. Bij verschil met oudere entries geldt de tekst hierboven.
+**Voorjaarspilot, 28 december 2026.** Volledig herschreven volgens `docs/pilot/besluit-voorjaarspilot.md`, versie 1.3. Bij verschil met oudere entries geldt de tekst hierboven. De founder bevestigde de startdata, de verenigingsprijs van €300 zonder hoofdprijs en maand 1 in maart 2027.
 
 - **Kalender:** start op 8 of 22 maart 2027 in plaats van december of januari; regel met S, T, N en J; alleen twee kalenders, andere faculteiten op de wachtlijst tot het lanceringsbesluit; kalender per persoon volgens de eigen faculteit, zonder standaardkalender; terugkeer gemeten in juni; poorten met vier uitzonderingen; nieuwe schuifregel, termijnen en volgorde van uitgaven (§3).
 - **Experiment:** één factor, met of zonder punten en catalogus, van registratie tot en met T; vanaf T + 1 verdient iedereen punten. Gelijk maximum van €5 per persoon, met een vast tegoed voor de niet-beloonde arm en voor beide armen een instellingsanker en zeven dagen wachttijd. H1 rekent met het startdoel van vóór de loting; uitstappers blijven in de noemer. Terugkeer in juni per arm is alleen beschrijvend (§4). Vervallen: arm B, Belofte vroeg of laat, rustperiode en steigertoets (H3a, H3b), squadprompt als experiment.

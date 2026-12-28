@@ -1,8 +1,8 @@
 # Besluit: voorjaarspilot 2027
 
-*28 december 2026, versie 1.2 na twee onafhankelijke controles (wijzigingen in §10). Vervangt de pilotopzet van november. Voor `docs/pilot/voorregistratie.md`, `docs/01-businessplan.md` en `docs/pitch/pitch.md` gelden de getallen in dit document.*
+*28 december 2026, versie 1.3: versie 1.2 plus de bevestiging door de founder van drie keuzes (wijzigingen in §10). Vervangt de pilotopzet van november. Voor `docs/pilot/voorregistratie.md`, `docs/01-businessplan.md` en `docs/pitch/pitch.md` gelden de getallen in dit document.*
 
-**Status per onderdeel.** **[B]** = besloten: de founder keurde op 28 december het voorstel in `docs/pilot/verdieping/README.md` §4 goed. **[U]** = uitwerking door het team, nog te bevestigen door de founder. **[I]** = verandert een voorwaarde van de investeerder en heeft diens instemming nodig. Een [U] of [I] mag in de andere documenten niet als vaststaand besluit staan.
+**Status per onderdeel.** **[B]** = besloten: de founder keurde op 28 december het voorstel in `docs/pilot/verdieping/README.md` §4 goed, en daarna drie uitwerkingen: de startdata (§2), de verenigingsprijs (§4) en maand 1 van de ronde (§7). **[U]** = uitwerking door het team, nog te bevestigen door de founder. **[I]** = verandert een voorwaarde van de investeerder en heeft diens instemming nodig. Een [U] of [I] mag in de andere documenten niet als vaststaand besluit staan.
 
 Rekenwerk: `docs/pilot/verdieping/voorjaarspilot.py`, uitvoer in `uitkomst-voorjaarspilot.txt`.
 
@@ -38,7 +38,7 @@ Andere faculteiten wijken af: Rechten in Groningen heeft tentamens en herkansing
 | Uiterlijk 1 februari | Rechtspersoon opgericht; kalenders bevestigd; offertes advocaat en reviewer; beschrijving founder; minimum eigen middelen (€12.000, werkhypothese) **[U]** |
 | Uiterlijk 15 februari | Poweranalyse; red-teamdag; prijslijst; mail, vragenlijst en arm zonder punten gebouwd; toesteltest **[U]** |
 | Uiterlijk 1 maart | Commercieel criterium; schriftelijke reactie investeerder op [I]; DPIA ondertekend; advies advocaat; code bevroren en onafhankelijk gereviewd; A/A-controle; ≥ 5 verenigingen schriftelijk toegezegd; voorregistratie vastgelegd **[U]** |
-| 8 maart / 22 maart | Start per kalender **[U]** |
+| 8 maart / 22 maart | Start per kalender **[B]**, als de kalenders zijn bevestigd en alle poorten dicht zijn |
 | Uiterlijk 3 mei | Lanceringsbesluit, na T van de laatste kalender en de prijscontrole **[U]** |
 | Vóór 1 mei | Getekende opdracht voor de volle tweede tranche (datum blijft) **[B]** |
 | 5 juli – 15 juli | Bedrijfsbesluit, na J van de laatste kalender **[U]** |
@@ -93,7 +93,7 @@ Wordt H1 beschrijvend (§5), dan geldt de rij "geen significant verschil". Gevol
 
 | Post | Bedrag | Regel **[U]** |
 |---|---|---|
-| Verenigingsprijs | €300 per vereniging per periode; vijf verenigingen, twee periodes: **€3.000** | Eén prijs in natura voor elke vereniging die de drempel haalt (25% deelname, werkhypothese uit de challengevoorwaarden). Geen hoofdprijs voor de eerste plaats; de ranglijst gaat om de eer. Een zesde vereniging kan alleen als €600 extra vooraf gedekt is |
+| Verenigingsprijs | €300 per vereniging per periode; vijf verenigingen, twee periodes: **€3.000** | €300 in natura voor elke vereniging die de drempel haalt, zonder hoofdprijs voor de eerste plaats **[B]**; de ranglijst gaat om de eer. Drempel: 25% deelname (werkhypothese uit de challengevoorwaarden). Een zesde vereniging kan alleen als €600 extra vooraf gedekt is |
 | Catalogus beloonde arm, tot en met T | **€1.000** | Hoogstens €5 per persoon; genoeg voor 200 deelnemers die het maximum halen. Is de post op, dan vult de buffer aan (hoogstens €1.000), zodat iedereen die €5 verdient ze ook krijgt. Deze reserve hoort bij de vooraf vastgelegde voorraad |
 | Vast tegoed niet-beloonde arm, na T | **€2.000** | €5 per persoon, 400 deelnemers bij een pilot van 800 |
 | Catalogus van T + 1 tot en met J, alle deelnemers | **€2.000** | €7 per voorjaarsactieve deelnemer: €10,80 ÷ 4 × 500 seats = €1.350, min €300 prijs, gedeeld door 150 actieven in het product dat we verkopen |
@@ -157,7 +157,7 @@ Zonder instemming op 1 maart zijn de voorwaarden van tranche 2 niet afgesproken,
 
 ## 7. Geld
 
-**[U]** Maand 1 van de ronde wordt **maart 2027** in plaats van januari. De begroting blijft €560.000 over 21 maanden en loopt dan tot en met november 2028. Tranche 1 (€200.000) dekt maart – augustus 2027, tranche 2 begint in september 2027. Het financierbare punt blijft maand 15: mei 2028, met zes maanden runway erna.
+**[B]** Maand 1 van de ronde wordt **maart 2027** in plaats van januari. **[U]** De begroting blijft €560.000 over 21 maanden en loopt dan tot en met november 2028. Tranche 1 (€200.000) dekt maart – augustus 2027, tranche 2 begint in september 2027. Het financierbare punt blijft maand 15: mei 2028, met zes maanden runway erna.
 
 | Post | Was | Wordt |
 |---|---|---|
@@ -191,3 +191,5 @@ Productplan, specificatie, architectuur, UX-ontwerp, DPIA en de juridische conce
 De onafhankelijke controle vond fouten in versie 1.0. Gewijzigd: het experiment stopt op T in plaats van na J; een gelijk maximum per arm vanwege de Wet op de kansspelen; H1 rekent met het startdoel; één lotingsregel; D7 beslist op de beloonde arm; (c) telt beide armen; de vergelijking van schadesignalen heeft een minimum van 3 personen; "geldige verklaring" is gedefinieerd; het commercieel criterium valt buiten de schuifregel; de lijst voor de investeerder is compleet; de pilotbeloningen gaan van €5.000 naar €8.000 en de buffer van €18.500 naar €15.500.
 
 **Versie 1.2** vult de randgevallen in die een tweede controle vond: wat een poort is, wat er gebeurt zonder positief advies van de advocaat, de laatste lotingsdag, een maximum van 400 per arm, gelijke voorwaarden voor beide armen, dekking van alle beloningen, welke accounts meetellen, een prijsondergrens voor opdrachten en het vervolg na een schade- of fraudealarm. Behouden uit eerdere stukken **[U]**: activatie van minstens 60% als eis bij het lanceringsbesluit.
+
+**Versie 1.3** legt vast dat de founder op 28 december drie keuzes bevestigde: start op 8 en 22 maart, €300 per vereniging die de drempel haalt zonder hoofdprijs, en maand 1 van de ronde in maart 2027. De voorwaarden daarbij blijven gelden: bevestigde kalenders en gesloten poorten, en advies van de advocaat over de €300. Alle andere punten met [U] zijn nog niet bevestigd.

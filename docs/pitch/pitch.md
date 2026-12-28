@@ -1,6 +1,6 @@
 # Rewarded — Pitch (v5, 28 december 2026)
 
-*Voor het kritische team. Alle getallen en data over de pilot en het geld volgen uit `docs/pilot/besluit-voorjaarspilot.md`, versie 1.2; bij verschil geldt dat document. Verdere onderbouwing: `docs/01-businessplan.md`, `docs/02-productplan.md`, `docs/pilot/voorregistratie.md` en `docs/research/`. Wat "aanname" heet, is niet getoetst. Rekensommen zijn van het strategieteam. Wat alleen via zoekresultaten is gezien, staat zo gemarkeerd.*
+*Voor het kritische team. Alle getallen en data over de pilot en het geld volgen uit `docs/pilot/besluit-voorjaarspilot.md`, versie 1.3; bij verschil geldt dat document. Verdere onderbouwing: `docs/01-businessplan.md`, `docs/02-productplan.md`, `docs/pilot/voorregistratie.md` en `docs/research/`. Wat "aanname" heet, is niet getoetst. Rekensommen zijn van het strategieteam. Wat alleen via zoekresultaten is gezien, staat zo gemarkeerd.*
 
 *Status: **[B]** is een besluit van de founder van 28 december 2026. **[U]** is uitwerking door het team, te bevestigen door de founder. **[I]** vraagt instemming van de investeerder en is niet afgesproken.*
 
@@ -47,7 +47,7 @@ De web-MVP heeft vier onderdelen.
 1. **Focus-engine.** Sessies van 25, 50 of 90 minuten. Een sessie loopt alleen zolang Rewarded zichtbaar op het scherm staat: telefoon met het scherm naar beneden, terwijl de app het scherm aanhoudt. Wie de app verlaat, ziet waarom de sessie stopte.
 2. **Dagdoel, weekprestatie en punten.** Het zelfgekozen dagdoel en de weekprestatie staan voorop. Punten per minuut volgen een vaste, gepubliceerde ratio, met een plafond van 300 minuten per dag. Ze zijn inwisselbaar in een vooraf gefinancierde catalogus, niet voor geld. De eerste verzilvering kan na vijf uur getelde focus en een wachttijd van zeven dagen.
 3. **Squads, duels en verenigingen.** Drie tot zes vrienden zien live wie focust en bouwen samen een streak op. Duels win je op gehaalde dagdoelen. Verenigingen staan op een ranglijst op deelnamegraad, met een openbaar ledental uit een externe bron. Individuele vergelijking blijft binnen de squad.
-4. **Verenigingsprijs en Belofte.** Elke vereniging die een vooraf bekende drempel haalt (25% deelname, werkhypothese), krijgt dezelfde prijs in natura. De uitslag is pas definitief na een steekproef. Er is geen prijs voor de eerste plaats. **[U]** Bij de Belofte belooft een student zichzelf dagen en minuten, met zijn squad als getuige en zonder punten. Iedereen krijgt dat aanbod zes dagen voor het einde van de tentamenperiode. **[U]**
+4. **Verenigingsprijs en Belofte.** Elke vereniging die een vooraf bekende drempel haalt (25% deelname, werkhypothese), krijgt dezelfde prijs in natura. De uitslag is pas definitief na een steekproef. Er is geen prijs voor de eerste plaats. **[B]** Bij de Belofte belooft een student zichzelf dagen en minuten, met zijn squad als getuige en zonder punten. Iedereen krijgt dat aanbod zes dagen voor het einde van de tentamenperiode. **[U]**
 
 Trekkingen worden niet gebouwd en er is geen inzet met geld. Rewarded verdient nooit aan falen.
 
@@ -131,7 +131,7 @@ Alleen bij "significant lager" raakt H1 tranche 2. Tot het bedrijfsbesluit gebru
 
 **Beloningen in de pilot [U].** Samen €8.000. De voorraad ligt per periode vooraf vast.
 
-- €3.000 voor verenigingsprijzen: €300 per vereniging per periode, voor vijf verenigingen en twee periodes. Zonder positief advies van de advocaat op 1 maart is de prijs hoogstens €75. Een zesde vereniging kan alleen als €600 extra vooraf gedekt is;
+- €3.000 voor verenigingsprijzen: €300 per vereniging per periode **[B]**, voor vijf verenigingen en twee periodes. Zonder positief advies van de advocaat op 1 maart is de prijs hoogstens €75. Een zesde vereniging kan alleen als €600 extra vooraf gedekt is;
 - €1.000 voor de catalogus van de beloonde groep, genoeg voor 200 deelnemers die het maximum halen. Is dat op, dan vult de buffer aan met hoogstens €1.000. Iedereen die €5 verdient, krijgt die ook;
 - €2.000 voor het vaste tegoed van de andere groep, genoeg voor 400 deelnemers. Zonder loting gaat dit naar de voorjaarscatalogus;
 - €2.000 voor de catalogus na de voorjaarstentamens tot en met juni, voor alle deelnemers. Dat is €7 per actieve student, even royaal als het product dat we verkopen (rekensom).
@@ -166,7 +166,7 @@ Alleen bij "significant lager" raakt H1 tranche 2. Tot het bedrijfsbesluit gebru
 | Poorten 2 | Uiterlijk 15 februari **[U]** | Poweranalyse; red-teamdag; prijslijst; mail, vragenlijst en groep zonder punten gebouwd; toesteltest | Op 8 maart nog open: de schuifregel |
 | Commercieel criterium | 1 maart (één keer verschoven **[B]**; datum **[U]**) | ≥ 3 geldige intentieverklaringen, minstens één bij een betaler die niet afhangt van een aandringend bestuur; de gesprekken zijn gevoerd **[B]**. Geldig is: getekend, ≥ €8 per seat per tentamenperiode (of ≥ €24 per jaar) en ≥ 150 seats **[U]** | Geen geldige verklaring: geen pilot **[B]**, ook niet op 22 maart. Eén of twee, of een andere eis niet gehaald: de pilot mag door, zonder aangetoonde betaler en zonder tranche 2 **[U]** |
 | Poorten 3 | Uiterlijk 1 maart **[U]** | Ondertekende DPIA; overig advies van de advocaat; code bevroren en gereviewd; A/A-controle; ≥ 5 verenigingen schriftelijk toegezegd; voorregistratie vastgelegd | Op 8 maart nog open: de schuifregel |
-| Start | 8 maart en 22 maart **[U]** | Alle poorten dicht | — |
+| Start | 8 maart en 22 maart **[B]** | Alle poorten dicht | — |
 | Lanceringsbesluit | Uiterlijk 3 mei **[U]** | D7 ≥ 25% in de beloonde groep (minstens één sessiedag op dag 6–8, registratie in de eerste tien dagen); activatie ≥ 60% **[U]**; bovengrens van de geschatte fraude onder 5% **[B]**; elk alarm over schade beoordeeld, zonder bezwaar tegen uitbreiding; beloningen binnen het budget | **D7 < 15%: geen uitbreiding en geen tranche 2.** Tussen 15% en 25%: hoogstens één herhaling; tot die slaagt geen uitbreiding |
 | Gecontroleerde uitbreiding | Mei – augustus | Nieuwe verenigingen op uitnodiging; hoogstens 3.000 maandelijks actieve gebruikers (werkhypothese), daarboven een wachtlijst | Een kanaal met een fraudebovengrens van 5% of meer stopt, gemeten vanaf 150 gecontroleerde accounts **[U]** |
 | Bedrijfsbesluit | 5 – 15 juli **[U]** | Voorwaarden voor tranche 2; H1; gebruik in de rustige weken; terugkeer van studenten en squads; deelnamegraad per vereniging; welzijn | **Gebruik in de rustige weken < 6%: geen tranche 2 en geen opschaling** |
@@ -240,7 +240,7 @@ DPIA-ondersteuning, codereview en overig advies, zoals over de uitstapregel en d
 
 **Financierbaar volgend punt** (werkhypothese, maand 15, mei 2028): ≥ 5 betaalde contracten met samen ≥ 2.500 seats, ≥ 30% actieve seats in de tentamenperiode bij minstens twee klanten, en één herhaalorder van dezelfde klant voor een volgende periode. Dat is ongeveer €22.500 gecontracteerde omzet per tentamenperiode (rekensom).
 
-**Vraag: €560.000 pre-seed in twee tranches**, gelijk aan de begroting over 21 maanden. Maand 1 is maart 2027, maand 21 is november 2028. **[U]**
+**Vraag: €560.000 pre-seed in twee tranches**, gelijk aan de begroting over 21 maanden. Maand 1 is maart 2027 **[B]**, maand 21 is november 2028.
 
 | Post (21 maanden, aannames) | Bedrag |
 |---|---|
@@ -399,7 +399,7 @@ Naast de regels hierboven geldt:
 - Deelnemersbescherming: het uitbreidingscohort en 16- en 17-jarigen verdienen in een rustsquad persoonlijk punten, in de woorden van het besluit (jurist; gedragswetenschapper S2).
 - Marktomvang: ARR alleen als ambitiemaat, niet in de rapportage (lezing strategieteam van investeerder S4).
 
-**Voorjaarspilot, 28 december 2026.** Herzien volgens `docs/pilot/besluit-voorjaarspilot.md`, versie 1.2. Versie v5.
+**Voorjaarspilot, 28 december 2026.** Herzien volgens `docs/pilot/besluit-voorjaarspilot.md`, versie 1.3. Versie v5. De founder bevestigde de startdata, de verenigingsprijs van €300 zonder hoofdprijs en maand 1 in maart 2027.
 
 - Eén sectie "Wat er sinds november veranderde" vervangt de drie secties per ronde, met de redenen voor de nieuwe opzet.
 - Nieuwe sectie "De pilot": één experiment (met of zonder punten en catalogus) tot en met de voorjaarstentamens, een gelijk maximum van €5 per persoon in beide groepen, het startdoel als basis voor H1, terugkeer gemeten in juni, wat de toets wel en niet kan aantonen, en de meetvervuiling. De vier oude experimenten en de toets op blijvend gedrag zijn uit de tekst.
