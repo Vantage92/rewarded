@@ -1,0 +1,67 @@
+== 1. Steigertoets: kans per uitkomst (Holm, eerste stap) ==
+-- 300 deelnemers samen, 25% terugkeer in april in de doorlopende arm
+  steiger is WAAR (april gelijk, begin -30%)              verdringing=  3%  afhankelijkheid=  3%  steiger=  9%  onbeslist= 86%  binnen_delta= 42%  gevoeligheid= 23%
+  punten doen NIETS (april gelijk, begin gelijk)          verdringing=  3%  afhankelijkheid=  3%  steiger=  2%  onbeslist= 92%  binnen_delta= 42%  gevoeligheid=  4%
+  rustarm verliest 30% van de terugkeerders               verdringing=  0%  afhankelijkheid= 29%  steiger=  2%  onbeslist= 69%  binnen_delta=  7%  gevoeligheid= 24%
+  rustarm verliest HELFT van de terugkeerders             verdringing=  0%  afhankelijkheid= 67%  steiger=  0%  onbeslist= 33%  binnen_delta=  1%  gevoeligheid= 23%
+-- 550 deelnemers samen, 25% terugkeer in april in de doorlopende arm
+  steiger is WAAR (april gelijk, begin -30%)              verdringing=  3%  afhankelijkheid=  3%  steiger= 21%  onbeslist= 73%  binnen_delta= 64%  gevoeligheid= 34%
+  punten doen NIETS (april gelijk, begin gelijk)          verdringing=  3%  afhankelijkheid=  3%  steiger=  3%  onbeslist= 91%  binnen_delta= 65%  gevoeligheid=  5%
+  rustarm verliest 30% van de terugkeerders               verdringing=  0%  afhankelijkheid= 47%  steiger=  3%  onbeslist= 49%  binnen_delta= 10%  gevoeligheid= 33%
+  rustarm verliest HELFT van de terugkeerders             verdringing=  0%  afhankelijkheid= 91%  steiger=  0%  onbeslist=  9%  binnen_delta=  1%  gevoeligheid= 33%
+-- 800 deelnemers samen, 25% terugkeer in april in de doorlopende arm
+  steiger is WAAR (april gelijk, begin -30%)              verdringing=  3%  afhankelijkheid=  3%  steiger= 34%  onbeslist= 61%  binnen_delta= 80%  gevoeligheid= 43%
+  punten doen NIETS (april gelijk, begin gelijk)          verdringing=  3%  afhankelijkheid=  3%  steiger=  3%  onbeslist= 91%  binnen_delta= 81%  gevoeligheid=  5%
+  rustarm verliest 30% van de terugkeerders               verdringing=  0%  afhankelijkheid= 62%  steiger=  5%  onbeslist= 33%  binnen_delta= 12%  gevoeligheid= 44%
+  rustarm verliest HELFT van de terugkeerders             verdringing=  0%  afhankelijkheid= 98%  steiger=  0%  onbeslist=  2%  binnen_delta=  0%  gevoeligheid= 44%
+-- Absolute marge bij lage terugkeer: 12% in de doorlopende arm, 800 deelnemers
+  rustarm verliest 50% van de terugkeerders               verdringing=  0%  afhankelijkheid= 75%  steiger= 11%  onbeslist= 14%  binnen_delta= 41%  gevoeligheid= 43%
+-- Gunstiger: 95%-interval zonder Holm, 800 deelnemers
+  steiger is WAAR                                         verdringing=  4%  afhankelijkheid=  4%  steiger= 35%  onbeslist= 56%  binnen_delta= 86%  gevoeligheid= 43%
+-- Omvang waarbij een ware steiger herkend wordt
+   1600 deelnemers: steiger=64% (gevoeligheid 68%)
+   2400 deelnemers: steiger=79% (gevoeligheid 83%)
+   3200 deelnemers: steiger=86% (gevoeligheid 91%)
+   4800 deelnemers: steiger=93% (gevoeligheid 98%)
+   6400 deelnemers: steiger=94% (gevoeligheid 99%)
+
+== 1b. Gevoeligheid voor de aannames (800 deelnemers, steiger is waar) ==
+  15% actief na de tentamens, daling 30%: steiger=33% gevoeligheid=43%
+  15% actief na de tentamens, daling 50%: steiger=66% gevoeligheid=84%
+  30% actief na de tentamens, daling 30%: steiger=57% gevoeligheid=73%
+  30% actief na de tentamens, daling 50%: steiger=76% gevoeligheid=99%
+  45% actief na de tentamens, daling 30%: steiger=72% gevoeligheid=92%
+  45% actief na de tentamens, daling 50%: steiger=77% gevoeligheid=100%
+
+== 2. Voorwaarden (c) en (d) op de doorlopende arm ==
+  300 deelnemers -> 52 januari-actieven doorlopend; (d) lat 25%: ware waarde 20% -> haalt 23%, ware waarde 25% -> haalt 55%, ware waarde 30% -> haalt 83%, ware waarde 35% -> haalt 95%
+  550 deelnemers -> 96 januari-actieven doorlopend; (d) lat 25%: ware waarde 20% -> haalt 14%, ware waarde 25% -> haalt 54%, ware waarde 30% -> haalt 88%, ware waarde 35% -> haalt 99%
+  800 deelnemers -> 140 januari-actieven doorlopend; (d) lat 25%: ware waarde 20% -> haalt 9%, ware waarde 25% -> haalt 53%, ware waarde 30% -> haalt 92%, ware waarde 35% -> haalt 100%
+
+== 3. Fraudegrens: bovengrens 95%-interval < 5% (VR §7.1: 30 accounts per week) ==
+  start 2 dec, 8 steekproefweken: n=240, hoogstens 5 fraudeurs (2.1%); ware fraude 1% -> haalt 97%, ware fraude 2% -> haalt 65%, ware fraude 3% -> haalt 27%
+  start 4 jan, 5 steekproefweken: n=150, hoogstens 2 fraudeurs (1.3%); ware fraude 1% -> haalt 81%, ware fraude 2% -> haalt 42%, ware fraude 3% -> haalt 17%
+  start 4 jan, 3 steekproefweken: n=90, hoogstens 0 fraudeurs (0.0%); ware fraude 1% -> haalt 40%, ware fraude 2% -> haalt 16%, ware fraude 3% -> haalt 6%
+
+== 4. Schadegrens < 2% per week, elke pilotweek (VR §5.1) ==
+  100 wekelijks actieven, normaal 0.5%: 5 weken zonder alarm 62%, 8 weken 47%
+  100 wekelijks actieven, normaal 1.0%: 5 weken zonder alarm 22%, 8 weken 9%
+  100 wekelijks actieven, normaal 2.0%: 5 weken zonder alarm 1%, 8 weken 0%
+  200 wekelijks actieven, normaal 0.5%: 5 weken zonder alarm 91%, 8 weken 86%
+  200 wekelijks actieven, normaal 1.0%: 5 weken zonder alarm 47%, 8 weken 29%
+  200 wekelijks actieven, normaal 2.0%: 5 weken zonder alarm 1%, 8 weken 0%
+  300 wekelijks actieven, normaal 0.5%: 5 weken zonder alarm 98%, 8 weken 97%
+  300 wekelijks actieven, normaal 1.0%: 5 weken zonder alarm 65%, 8 weken 50%
+  300 wekelijks actieven, normaal 2.0%: 5 weken zonder alarm 2%, 8 weken 0%
+
+== 5. H2: kleinste detecteerbare verschil in aandeel gehaalde dagdoelen (80% power) ==
+  300 deelnemers: 9.4%-punt (sd per persoon 0,25)
+  550 deelnemers: 7.0%-punt (sd per persoon 0,25)
+  800 deelnemers: 5.8%-punt (sd per persoon 0,25)
+
+== 6. Break-even in seats (vier bestellingen per jaar; businessplan §6 en §10) ==
+  volledig team (alleen salarissen), EUR 21,000/mnd, EUR 36/seat: 14,141 seats
+  volledig team (alleen salarissen), EUR 21,000/mnd, EUR 24/seat: 25,301 seats
+  scenario 4, EUR 13,840/mnd, EUR 36/seat: 9,320 seats
+  scenario 4, EUR 13,840/mnd, EUR 24/seat: 16,675 seats
+  bijdrage bij 2.500 seats: EUR 44,550 per jaar (EUR 36), dekt 27% van scenario 4
