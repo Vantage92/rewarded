@@ -1,8 +1,8 @@
 # Rewarded — Pitch (v5, 28 december 2026)
 
-*Voor het kritische team. Alle getallen en data over de pilot en het geld volgen uit `docs/pilot/besluit-voorjaarspilot.md`; bij verschil geldt dat document. Verdere onderbouwing: `docs/01-businessplan.md`, `docs/02-productplan.md`, `docs/pilot/voorregistratie.md` en de rapporten in `docs/research/`. Wat "aanname" heet, is niet getoetst. Rekensommen zijn van het strategieteam. Wat alleen via zoekresultaten is gezien, staat zo gemarkeerd.*
+*Voor het kritische team. Alle getallen en data over de pilot en het geld volgen uit `docs/pilot/besluit-voorjaarspilot.md`, versie 1.1; bij verschil geldt dat document. Verdere onderbouwing: `docs/01-businessplan.md`, `docs/02-productplan.md`, `docs/pilot/voorregistratie.md` en de rapporten in `docs/research/`. Wat "aanname" heet, is niet getoetst. Rekensommen zijn van het strategieteam. Wat alleen via zoekresultaten is gezien, staat zo gemarkeerd.*
 
-*Status: **[B]** is een besluit van de founder van 28 december 2026. **[U]** is uitwerking door het team, te bevestigen door de founder. **[I]** is een voorstel dat instemming van de investeerder vraagt; het is niet afgesproken.*
+*Status: **[B]** is een besluit van de founder van 28 december 2026. **[U]** is uitwerking door het team, te bevestigen door de founder. **[I]** vraagt instemming van de investeerder en is niet afgesproken.*
 
 ## In één zin
 
@@ -10,11 +10,11 @@ Rewarded laat studenten samen hun telefoon wegleggen en beloont hun focustijd me
 
 ## Wat er sinds november veranderde
 
-In november stond er een pilot met vier experimenten, met een start in december of uiterlijk op 4 januari. Die opzet is vervangen. De redenen:
+De pilot met vier experimenten en een start uiterlijk op 4 januari is vervangen. De redenen:
 
-1. **De pilot kon niet op 4 januari starten.** In productie kan niemand inloggen, omdat de mail met de inlogcode niet wordt verstuurd. De vragenlijst is niet gebouwd, de toesteltest is niet gedaan en de voorregistratie had nog 52 open invulkaders.
-2. **De toets op blijvend gedrag was te klein om te beslissen.** We wilden meten of studenten blijven focussen als de punten stoppen. Klopt die hypothese, dan herkent de toets dat bij 300 tot 800 deelnemers in 9% tot 34% van de gevallen (simulatie op aannames). Toch bepaalde die uitkomst of tranche 2 €360.000 of €180.000 werd.
-3. **De kernvraag werd niet getoetst.** Iedereen kreeg tijdens de tentamens een beloning. We zouden dus niet weten of belonen beter werkt dan niet belonen.
+1. **De pilot kon niet op 4 januari starten.** In productie kan niemand inloggen, omdat de mail met de inlogcode niet wordt verstuurd. Ook de vragenlijst en de toesteltest ontbreken.
+2. **De toets op blijvend gedrag was te klein om te beslissen.** Klopt de hypothese dat studenten blijven focussen als de punten stoppen, dan herkent de toets dat bij 300 tot 800 deelnemers in 9% tot 34% van de gevallen (simulatie op aannames). Toch bepaalde die uitkomst of tranche 2 €360.000 of €180.000 werd.
+3. **De kernvraag werd niet getoetst.** Iedereen kreeg tijdens de tentamens een beloning.
 
 Daarom geldt nu:
 
@@ -22,23 +22,23 @@ Daarom geldt nu:
 - Er is één experiment: met of zonder punten en catalogus. **[B]**
 - Gedrag na afloop van de beloning beschrijven we hooguit. We toetsen het niet, er hangt geen geld aan en we beloven het niet. **[B]**
 - Januari en februari zijn voor 10 tot 15 gesprekken met budgethouders. Tekent niemand een intentieverklaring, dan is er geen pilot. **[B]**
-- Voor tranche 2 blijven vier voorwaarden over. Twee vervallen, als de investeerder daarmee instemt. **[I]**
+- Voor tranche 2 stellen we vier voorwaarden voor. Twee oude vervallen, als de investeerder daarmee instemt. **[I]**
 
-De prijs van deze keuze: de pilot zegt niets meer over blijvend gedrag. De oude opzet had dat waarschijnlijk ook niet gekund.
+Het nadeel: de pilot zegt niets meer over blijvend gedrag. De oude opzet had dat waarschijnlijk ook niet gekund.
 
 ## Het probleem
 
-Studenten verliezen in de weken voor hun tentamens de strijd met hun telefoon en weten dat zelf. Focus-apps bestaan al tien jaar: Forest heeft tientallen miljoenen downloads, Opal naar eigen zeggen miljoenen omzet. Toch houden ze gebruikers slecht vast. Dertig dagen na installatie is doorgaans minder dan tien procent nog actief. De motivatie moet bij die apps van de gebruiker zelf komen, juist als die het zwakst is.
+Studenten kunnen in de weken voor hun tentamens hun telefoon moeilijk wegleggen en weten dat zelf. Focus-apps bestaan al tien jaar: Forest heeft tientallen miljoenen downloads, Opal naar eigen zeggen miljoenen omzet. Toch houden ze gebruikers slecht vast. Dertig dagen na installatie is doorgaans minder dan tien procent nog actief. De motivatie moet bij die apps van de gebruiker zelf komen.
 
 De behoefte zit in de tentamenperiodes, en die verschillen per instelling en per faculteit.
 
 ## Het inzicht
 
-Belonen voor telefoonvrije tijd is al geprobeerd. Hold bereikte in Noorwegen naar eigen zeggen veertig procent van de studenten. Pocket Points zat op meer dan tweehonderd Amerikaanse campussen. Beide zakten weg. Ons onderzoek (rapport 01) wijst drie oorzaken aan. Voor de eerste twee hebben we een ontwerpkeuze gemaakt. De derde lossen we niet op; daar passen we onze belofte op aan.
+Belonen voor telefoonvrije tijd is al geprobeerd. Hold bereikte in Noorwegen naar eigen zeggen veertig procent van de studenten. Pocket Points zat op meer dan tweehonderd Amerikaanse campussen. Beide zakten weg. Ons onderzoek (rapport 01) wijst drie oorzaken aan. De derde lossen we niet op; daar passen we onze belofte op aan.
 
-1. **Niemand wilde de beloning blijvend betalen.** Een student die zijn telefoon weglegt, ziet geen advertenties, en merken betalen daar weinig voor. Sweatcoin haalt naar schatting zeven dollarcent per gebruiker per jaar op. Bij ons moet de instelling betalen. Of instellingen dat doen, toetsen we in januari en februari in gesprekken met budgethouders. Het beloningsbudget komt uit geboekte omzet of uit een vooraf begrote post met een plafond.
-2. **Beloning en controle liepen niet gelijk op.** Zodra er iets te halen is, loont valsspelen. StickK zag van 650.000 dollar aan inzet maar 50.000 verbeurd. Bij ons bepaalt de sterkte van het bewijs hoe hoog de beloning mag zijn, in vier treden. De laagste is "pagina zichtbaar in de browser", de hoogste native blokkade met controle van het toestel en menselijke steekproeven. Op het web zijn er alleen punten en kleine verdiende prijzen, nooit geld.
-3. **Het effect verdween zodra de beloning stopte.** Dat hoort bij geldprikkels: van 54 interventies had acht procent na afloop nog een meetbaar effect (rapport 08). Wij claimen geen uitzondering. Een instelling koopt Rewarded per tentamenperiode, voor de weken waarin studenten het nodig hebben. Of ze de volgende periode terugkomen, meten we in juni. Of ze zonder beloning blijven focussen, weten we na deze pilot niet.
+1. **Niemand wilde de beloning blijvend betalen.** Merken betalen weinig, want een student die zijn telefoon weglegt, ziet geen advertenties. Sweatcoin haalt naar schatting zeven dollarcent per gebruiker per jaar op. Bij ons moet de instelling betalen. Of instellingen dat doen, toetsen we in januari en februari. Het beloningsbudget komt uit geboekte omzet of uit een vooraf begrote post met een plafond.
+2. **Beloning en controle liepen niet gelijk op.** Zodra er iets te halen is, loont valsspelen. Bij ons bepaalt de sterkte van het bewijs hoe hoog de beloning mag zijn, in vier treden. Op het web zijn er alleen punten en kleine verdiende prijzen, nooit geld.
+3. **Het effect verdween zodra de beloning stopte.** Dat hoort bij geldprikkels: van 54 interventies had acht procent na afloop nog een meetbaar effect (rapport 08). Wij claimen geen uitzondering. Een instelling koopt Rewarded per tentamenperiode. Of studenten de volgende periode terugkomen, meten we in juni. Of ze zonder beloning blijven focussen, weten we na deze pilot niet.
 
 Wat we wel willen weten: focussen studenten tijdens de tentamens meer omdat ze beloond worden? Daarop rust het bedrijf. De pilot toetst een deel daarvan: of studenten met punten en catalogus vaker hun dagdoel halen in de app. Of ze ook meer studeren, bewijst dat niet.
 
@@ -47,25 +47,25 @@ Wat we wel willen weten: focussen studenten tijdens de tentamens meer omdat ze b
 De web-MVP heeft vier onderdelen, uitgewerkt in `docs/02-productplan.md`.
 
 1. **Focus-engine.** Sessies van 25, 50 of 90 minuten. Een sessie loopt alleen zolang Rewarded zichtbaar op het scherm staat: telefoon met het scherm naar beneden, terwijl de app het scherm aanhoudt. Wie de app verlaat, ziet waarom de sessie stopte.
-2. **Dagdoel, weekprestatie en punten.** Het zelfgekozen dagdoel en de weekprestatie staan voorop. Punten per minuut volgen een vaste, gepubliceerde ratio, met een plafond van 300 minuten per dag. Ze zijn inwisselbaar in een vooraf gefinancierde catalogus, bij voorkeur voor collectieve of symbolische beloningen. De catalogus toont de voorraad naast het aantal studenten dat mag verzilveren. Punten zijn niet inwisselbaar voor geld. De eerste verzilvering kan na vijf uur getelde focus en een wachttijd van zeven dagen.
+2. **Dagdoel, weekprestatie en punten.** Het zelfgekozen dagdoel en de weekprestatie staan voorop. Punten per minuut volgen een vaste, gepubliceerde ratio, met een plafond van 300 minuten per dag. Ze zijn inwisselbaar in een vooraf gefinancierde catalogus, niet voor geld. De eerste verzilvering kan na vijf uur getelde focus en een wachttijd van zeven dagen.
 3. **Squads, duels en verenigingen.** Drie tot zes vrienden zien live wie focust en bouwen samen een streak op. Duels win je op gehaalde dagdoelen. Verenigingen staan op een ranglijst op deelnamegraad, met een openbaar ledental uit een externe bron. Individuele vergelijking blijft binnen de squad.
-4. **Verenigingsprijs en Belofte.** Elke vereniging die een vooraf bekende drempel haalt, krijgt dezelfde prijs. De uitslag is pas definitief na een steekproef. Er is geen prijs voor de eerste plaats. **[U]** Bij de Belofte belooft een student zichzelf dagen en minuten, met zijn squad als getuige en zonder punten. Iedereen krijgt dat aanbod zes dagen voor het einde van de tentamenperiode. **[U]**
+4. **Verenigingsprijs en Belofte.** Elke vereniging die een vooraf bekende drempel haalt, krijgt dezelfde prijs in natura. De uitslag is pas definitief na een steekproef. Er is geen prijs voor de eerste plaats. **[U]** Bij de Belofte belooft een student zichzelf dagen en minuten, met zijn squad als getuige en zonder punten. Iedereen krijgt dat aanbod zes dagen voor het einde van de tentamenperiode. **[U]**
 
 Trekkingen worden niet gebouwd en er is geen inzet met geld. Rewarded verdient nooit aan falen.
 
-**Stand van de bouw op 28 december.** De web-MVP draait van begin tot eind op demodata. De server bepaalt of een sessie telt, en elke vereniging heeft een eigen tentamenkalender. Nog niet gebouwd zijn: een werkende mailer in productie, de vragenlijst, de loting beloond of niet beloond, de schermen voor de groep zonder punten, het junivenster in de kalender en een A/A-controle op de nieuwe opzet. Ook de toesteltest op iPhone en Android staat open. De founder bouwt met AI-ondersteunde ontwikkeling. De code voor toewijzing en puntengrootboek wordt vóór 1 maart bevroren en onafhankelijk gereviewd. **[U]**
+**Stand van de bouw op 28 december.** De web-MVP draait van begin tot eind op demodata. Nog niet gebouwd zijn: een werkende mailer in productie, de vragenlijst, de loting, het startdoel vóór de loting, het vaste tegoed, de schermen voor de groep zonder punten, het junivenster in de kalender en een A/A-controle op de nieuwe opzet. Ook de toesteltest op iPhone en Android staat open. De founder bouwt met AI-ondersteunde ontwikkeling. De code wordt vóór 1 maart bevroren en onafhankelijk gereviewd. **[U]**
 
 ## Waarom nu
 
-- **Instellingen erkennen de telefoon als probleem.** Yondr haalde volgens GovSpend $19 miljoen omzet bij Amerikaanse scholen in 2025, meer dan tien keer zoveel als in 2021. Daar richten wij ons op.
+- **Instellingen erkennen de telefoon als probleem.** Yondr haalde volgens GovSpend $19 miljoen omzet bij Amerikaanse scholen in 2025, meer dan tien keer zoveel als in 2021.
 - **"Study with me" is een bestaande cultuur op TikTok.** Studenten kennen het ritueel.
 - **De native API's bestaan.** De iOS Screen Time-API's en Android UsageStats maken controle mogelijk die er in de tijd van Hold niet was. Opal gebruikt ze al.
 
 ## Concurrentie en verdediging
 
-- **Opal en Forest.** Opal heeft "Social Sessions": vrienden blokkeren samen apps en zien wie de sessie verlaat. Forest heeft "Plant Together": verlaat één iemand de app, dan sterft de boom van de hele groep. Beide functies zagen we via zoekresultaten; de pagina's zelf zijn niet geopend.
-- **Opal for Schools.** Volgens zoekresultaten lanceerde Opal in september 2025 een aanbod voor scholen (eerste school Harvard-Westlake, Los Angeles): appblokkering, meldingen over naleving, optioneel beloningen en geanonimiseerde ranglijsten. Een aanbod voor universiteiten of voor Nederland is niet gevonden. Pagina's niet geopend, bronnen promotioneel.
-- **Zelfbouw.** Een universiteit of een leverancier van studentenwelzijn kan een timer met een ranglijst zelf inbouwen. Een vereniging kan een challenge in WhatsApp organiseren.
+- **Opal en Forest.** Opal heeft "Social Sessions": vrienden blokkeren samen apps en zien wie de sessie verlaat. Forest heeft "Plant Together": verlaat één iemand de app, dan sterft de boom van de hele groep. Beide functies zagen we alleen via zoekresultaten.
+- **Opal for Schools.** Volgens zoekresultaten lanceerde Opal in september 2025 een aanbod voor scholen (eerste school Harvard-Westlake, Los Angeles): appblokkering, meldingen over naleving, optioneel beloningen en geanonimiseerde ranglijsten. Een aanbod voor universiteiten of voor Nederland is niet gevonden. De bronnen zijn promotioneel.
+- **Zelfbouw.** Een universiteit kan een timer met een ranglijst zelf inbouwen. Een vereniging kan een challenge in WhatsApp organiseren.
 
 Opal en Forest zijn native, controleren sterker dan wij op het web en hebben meer bereik. Squads zijn dus geen verdediging. Verkoop aan instellingen is dat ook niet, want Opal verkoopt al aan scholen.
 
@@ -74,60 +74,68 @@ Opal en Forest zijn native, controleren sterker dan wij op het web en hebben mee
 1. **Het kanaal.** Wij komen binnen via de studievereniging. Opal for Schools zit daar voor zover wij weten niet. Elke vereniging die meedoet, maakt de ranglijst voor de andere verenigingen in de stad waardevoller.
 2. **De rivaliteit.** Verenigingen vergelijken zich op een gedeelde ranglijst op deelnamegraad, later stad tegen stad. Een instellingsapp of een WhatsApp-groep heeft dat niet. Of het studenten vasthoudt, weten we nog niet.
 
-In november noemden we gemeten blijvend gedrag als mogelijke derde pijler. Die is weg. Dat maakt de verdediging smaller. Toont de pilot dat belonen in de tentamenperiode helpt, dan is dat een argument in de verkoop, maar geen bescherming: een concurrent kan ook belonen.
+In november noemden we gemeten blijvend gedrag als mogelijk derde punt. Dat vervalt, en dat maakt de verdediging smaller. Halen studenten met punten in de pilot vaker hun dagdoel, dan helpt dat in de verkoop, maar het beschermt niet: een concurrent kan ook belonen.
 
-Daarom vragen we elke budgethouder naar Opal for Schools, naar zelfbouw en naar het WhatsApp-alternatief, en leggen we de antwoorden vast. In de pilot meten we hoeveel deelnemers Forest of Opal gebruiken en waarom ze Rewarded ernaast of in plaats daarvan gebruiken. De eerste native stap is Android UsageStats, vóór iOS. Of dat genoeg is om te verkopen, vragen we hun ook.
+Daarom vragen we elke budgethouder naar Opal for Schools, zelfbouw en WhatsApp, en leggen we de antwoorden vast. In de pilot meten we hoeveel deelnemers Forest of Opal gebruiken, en waarom ze Rewarded kiezen.
 
 ## Markt, wedge en go-to-market
 
-**Wedge.** We beginnen met de **blokchallenge**: hbo- en wo-studenten in de tentamenperiode van het voorjaar van 2027, via studieverenigingen in twee steden (werkhypothese Utrecht en Groningen). Leden vormen squads, elke vereniging kan een drempel halen voor een collectieve prijs, en het bestuur krijgt een dashboard. Een vereniging telt als toegezegd als ze schriftelijk haar ledental met bron, een promotieverplichting, een contactpersoon in het bestuur en de tentamenkalender heeft vastgelegd. Minstens één vereniging heeft een bestuur dat niet zelf heeft aangedrongen. Een deel van de deelnemers stroomt buiten verenigingen in. We rapporteren per instroomkanaal.
+**Wedge.** We beginnen met de **blokchallenge**: studenten in de tentamenperiode van het voorjaar van 2027, via studieverenigingen in Utrecht en Groningen (werkhypothese). Alleen faculteiten met een van de twee pilotkalenders doen mee aan het experiment. **[U]** Leden vormen squads, elke vereniging kan een drempel halen voor een collectieve prijs, en het bestuur krijgt een dashboard. Een vereniging telt als toegezegd als ze schriftelijk haar ledental met bron, een promotieverplichting, een contactpersoon en de tentamenkalender heeft vastgelegd. Minstens één vereniging heeft een bestuur dat niet zelf heeft aangedrongen. We rapporteren per instroomkanaal.
 
 **Betaler.** De student betaalt niet, en de vereniging zelden: 500 seats kosten bij onze prijshypothese €18.000 per jaar. De waarschijnlijke betalers zijn een faculteit, studentenwelzijn of een werkgever die via een vereniging sponsort. Dat is een hypothese; in de stukken staat nog geen betaler die heeft getekend.
 
-**Marktomvang.** Bij €36 per seat per jaar (hypothese) is het theoretische plafond in Nederland ongeveer €27,8 miljoen per jaar (773.270 hbo- en wo-studenten, CBS; rekensom). €1 miljoen ARR vraagt ongeveer 27.800 seats, 3,6% van alle Nederlandse studenten. Hoeveel verenigingsleden in Utrecht en Groningen bereikbaar zijn, weten we niet. De founder vraagt dat uiterlijk 1 februari 2027 op, samen met de kalenders (voorstel strategieteam). Of het in november al is opgevraagd, is niet bekend. Tot die gegevens er zijn, staat er geen getal.
+**Marktomvang.** Bij €36 per seat per jaar (hypothese) is het theoretische plafond in Nederland ongeveer €27,8 miljoen per jaar (773.270 hbo- en wo-studenten, CBS; rekensom). €1 miljoen ARR vraagt ongeveer 27.800 seats, 3,6% van alle Nederlandse studenten. Hoeveel verenigingsleden bereikbaar zijn, weten we niet. De founder vraagt dat uiterlijk 1 februari 2027 op (voorstel strategieteam). Tot die gegevens er zijn, staat er geen getal.
 
-**Pad naar een groter bedrijf.** €5 miljoen ARR vraagt bij €36 ongeveer 139.000 seats, of 280 contracten van 500 seats. Bij €24 is het ongeveer 208.000 seats en 420 contracten (rekensommen). In Nederland alleen is dat niet realistisch: 139.000 seats is ongeveer 18% van alle studenten. Het vraagt minstens één tweede land met een verenigingskanaal: Vlaanderen, het Verenigd Koninkrijk (societies) of Duitsland (Fachschaften). Dat het kanaal daar net zo werkt, is een aanname. Zonder tweede land is het realistische beeld een Nederlandse tool van €1–3 miljoen ARR. Toetreding valt buiten deze ronde; in tranche 2 voeren we wel gesprekken in het VK en Vlaanderen.
+**Pad naar een groter bedrijf.** €5 miljoen ARR vraagt bij €36 ongeveer 139.000 seats, of 280 contracten van 500 seats. Bij €24 is het ongeveer 208.000 seats (rekensommen). In Nederland alleen is dat niet realistisch: 139.000 seats is ongeveer 18% van alle studenten. Het vraagt minstens één tweede land met een verenigingskanaal: Vlaanderen, het Verenigd Koninkrijk of Duitsland. Dat het kanaal daar werkt, is een aanname. Zonder tweede land is het realistische beeld een Nederlandse tool van €1–3 miljoen ARR. Toetreding valt buiten deze ronde; in tranche 2 voeren we wel gesprekken in het VK en Vlaanderen.
 
 **Spanning in de route.** Wij meten inputs: getelde focustijd en gehaalde dagdoelen. Instellingen willen uitkomsten: studiesucces en minder uitval. We vragen daarom elke budgethouder of een instelling op inputs alleen zou verlengen, en of geaggregeerde studievoortgang achteraf beschikbaar is. Richting instellingen heet onze maat "focustijd die telde (Rewarded zichtbaar op het scherm)", met het verificatieniveau bij elk cijfer.
 
 ## De pilot
 
-**Vraag.** Halen studenten met punten en catalogus tijdens de tentamenperiode vaker hun dagdoel dan studenten zonder?
+**Hypothese (H1) [U].** "Studenten met punten en catalogus halen in de weken tot en met hun voorjaarstentamens vaker hun dagdoel dan studenten zonder."
 
 | Onderdeel | Opzet |
 |---|---|
-| Beloonde groep | Punten, een extra bonus voor het gehaalde dagdoel in de tentamenperiodes, en de catalogus **[B]** |
-| Niet-beloonde groep | Dezelfde app met dagdoel, streak, squad, ranglijst en Belofte, zonder punten en catalogus **[B]** |
-| Voor beide groepen gelijk | De collectieve verenigingsprijs. We meten dus het effect van de individuele beloning, niet van alle beloning samen **[U]** |
-| Loting | Per squad; wie alleen meedoet, wordt persoonlijk geloot **[U]** |
-| Duur | Van registratie tot en met de junitentamens; daarna krijgt iedereen punten en catalogus **[U]** |
-| Hoofdmaat (H1) | Aandeel dagen met een gehaald dagdoel, van registratie tot en met het einde van de voorjaarstentamens |
-| Tweede maat (H2, beschrijvend) | Aandeel studenten met minstens één sessiedag in het junivenster, per groep |
+| Beloonde groep | Punten, doelbonus en catalogus **[B]** |
+| Niet-beloonde groep | Dezelfde app met dagdoel, streak, squad, ranglijst en Belofte, zonder punten, doelbonus en catalogus **[B]** |
+| Gelijk voor beide groepen | De collectieve verenigingsprijs, en een maximum van €5 per persoon. De beloonde groep kan hoogstens dat bedrag verdienen, zolang de voorraad strekt. De andere groep krijgt het na de voorjaarstentamens als vast tegoed, na een wachttijd van zeven dagen en alleen met een bevestigd instellingsadres. We meten of verdienen helpt, niet of een cadeau helpt **[U]** |
+| Loting | Per persoon, nooit twee keer. Wie zich via een squadlink registreert, krijgt de groep van de maker. Wie al een groep heeft, houdt die. Een squad kan dus gemengd zijn; dat rapporteren we **[U]** |
+| Duur | Van registratie tot en met de laatste voorjaarstentamenweek. Daarna verdient iedereen punten, zonder terugwerkende kracht **[U]** |
+| Maat | Aandeel dagen waarop het startdoel is gehaald. De student kiest dat doel vóór hij zijn groep hoort **[U]** |
+| Juni | Terugkeer op het volledige product, voor beide groepen samen. Het verschil naar oorspronkelijke groep is beschrijvend **[U]** |
 
-Een onafhankelijke analist, niet betaald naar uitkomst, draait de analyse (naam volgt). De precieze maten staan in de voorregistratie, die uiterlijk 1 maart wordt vastgelegd. **[U]**
+Een onafhankelijke analist, niet betaald naar uitkomst, doet de analyse (naam volgt) volgens de voorregistratie. Die leggen we uiterlijk 1 maart vast. **[U]** Bij minder dan vijf toegezegde verenigingen start de pilot niet.
 
-**Wat de pilot kan aantonen.** Of de individuele beloning tijdens de voorjaarstentamens een fors verschil maakt. Het kleinste verschil dat we met 80% kans zien, is 9,4 procentpunt gehaalde dagdoelen bij 300 deelnemers, 7,0 bij 550 en 5,8 bij 800. Dat rust op aannames die de statisticus nog moet bevestigen. Bij minder dan vijf toegezegde verenigingen start de pilot niet.
+**Juridische poort voor de loting [U].** Onze lijn is dat loten geen kansspel is zolang geen groep een hoger maximum heeft. Een advocaat heeft dat niet bevestigd. Is het antwoord op 1 maart negatief of afwezig, dan loten we niet: iedereen krijgt punten, H1 vervalt en we claimen geen effect van belonen. Het team stelt voor dat (c) en (d) van tranche 2 dan gelden voor alle deelnemers van 18 jaar en ouder. Dat moet de founder nog bevestigen **[U]** en vraagt instemming van de investeerder. **[I]**
+
+**Wat de pilot kan aantonen.** Of punten en catalogus een fors verschil maken in gehaalde dagdoelen. Het kleinste verschil dat we met 80% kans zien, is 9,4 procentpunt bij 300 deelnemers, 7,0 bij 550 en 5,8 bij 800. Dat rust op aannames die de statisticus nog moet bevestigen.
 
 **Wat de pilot niet kan aantonen:**
 
 - dat gedrag blijft als de beloning stopt;
 - dat een kleiner effect er niet is: geen significant verschil is geen bewijs van geen effect;
-- dat belonen studenten in juni laat terugkomen. Voor terugkeer zien we pas verschillen van 10 tot 16 procentpunt, dus H2 is beschrijvend;
+- dat belonen studenten in juni laat terugkomen: dan verdient iedereen punten;
 - dat studenten meer studeren of betere cijfers halen;
-- dat squads, de ranglijst of de rivaliteit werken: beide groepen hebben die;
-- of een andere of grotere beloning werkt. We toetsen alleen punten met een kleine catalogus. Wie laat instroomt, kan daar vóór het einde van de voorjaarstentamens nog niets uit halen, want de eerste verzilvering vraagt vijf uur focus en zeven dagen wachttijd.
+- dat squads, de ranglijst of de verenigingsprijs werken: beide groepen hebben die;
+- of een andere of grotere beloning werkt.
 
-**Meetvervuiling.** De beloonde groep heeft een reden om een sessie te laten lopen zonder te studeren. Een hoger aandeel gehaalde dagdoelen kan dus deels schijn zijn. We rapporteren de hoofdmaat daarom ook zonder verdachte en frauduleuze accounts, en leggen zelfgerapporteerde studietijd ernaast. Verenigingsgenoten kunnen ook weten in welke groep de ander zit. Dat melden we bij de uitkomst.
+**Meetvervuiling.** De beloonde groep heeft een reden om een sessie te laten lopen zonder te studeren. De niet-beloonde groep kan studeren zonder de app te openen. Een verschil kan dus deels schijn zijn. We rapporteren H1 daarom ook zonder verdachte en frauduleuze accounts, met zelfgerapporteerde studietijd ernaast. Verenigingsgenoten kunnen elkaars groep kennen.
 
-| Uitkomst van de hoofdmaat | Gevolg **[U]** |
+| Uitkomst van H1 | Gevolg, na het bedrijfsbesluit in juli **[U]** |
 |---|---|
-| Beloonde groep significant hoger | De beloningslaag blijft. We mogen zeggen dat belonen in de tentamenperiode hielp, met grootte en interval |
-| Beloonde groep significant lager | De individuele beloningslaag gaat eruit |
+| Beloond significant hoger, ook zonder verdachte accounts | De beloningslaag blijft. We mogen zeggen: "studenten met punten haalden in de app vaker hun dagdoel, in de weken tot en met de tentamens", met grootte en interval |
+| Beloond significant hoger, maar niet zonder verdachte accounts | Geldt als geen significant verschil |
+| Beloond significant lager | De individuele beloningslaag gaat er vanaf het najaar uit. De voorwaarden voor tranche 2 gaan opnieuw naar de investeerder |
 | Geen significant verschil | We claimen geen effect van belonen en breiden de beloningslaag niet uit |
 
-De uitkomst bepaalt de vorm van het product, niet de omvang van tranche 2.
+H1 bepaalt de vorm van het product, niet de omvang van tranche 2.
 
-**Beloningen in de pilot [U].** Het plafond is €5.000. Daarvan is €3.000 voor verenigingsprijzen: €300 per vereniging per periode, voor vijf verenigingen en twee periodes. De catalogus krijgt hoogstens €2.000, ongeveer €7 per actieve student per periode. Dat is even royaal als het product dat we verkopen (rekensom).
+**Beloningen in de pilot [U].** Het plafond is €8.000:
+
+- €3.000 voor verenigingsprijzen: €300 per vereniging per periode, voor vijf verenigingen en twee periodes. Een zesde vereniging kan alleen als €600 extra vooraf gedekt is;
+- €1.000 voor de catalogus van de beloonde groep, genoeg voor 200 deelnemers die het maximum halen;
+- €2.000 voor het vaste tegoed van de andere groep, genoeg voor 400 deelnemers;
+- €2.000 voor de catalogus in juni, voor alle deelnemers. Dat is €7 per actieve student, even royaal als het product dat we verkopen (rekensom).
 
 **Kalender [U].** De tentamendata zijn alleen via zoekresultaten gezien en zijn een aanname tot de founder ze op de primaire pagina's heeft bevestigd, uiterlijk 1 februari.
 
@@ -139,15 +147,15 @@ De uitkomst bepaalt de vorm van het product, niet de omvang van tranche 2.
 | Rustige weken na de herkansingen | 12 – 25 april | 26 april – 9 mei |
 | Junivenster | 31 mei – 13 juni | 21 juni – 4 juli |
 
-Staat er op 8 maart nog een poort open, dan start alleen de kalender van 22 maart. Lukt dat ook niet, dan is er geen voorjaarspilot en herziet de founder het plan. Een poort wordt nooit omgezet om een datum te halen. **[U]**
+**Schuifregel [U].** Staat er op 8 maart nog een poort open, dan start alleen de kalender van 22 maart, als alles dan dicht is. Lukt dat ook niet, dan is er geen voorjaarspilot en herziet de founder het plan. Een poort wordt nooit omgezet om een datum te halen.
 
 **Deelnemersbescherming.** Dit is een experiment met jongeren in hun drukste weken.
 
-- De loting staat vóór het akkoord in de onboarding, met de datum waarop iedereen punten krijgt. Uitstappen kan altijd, zonder nadeel, en geeft niet eerder punten. **[U]**
-- 16- en 17-jarigen krijgen beloningen volgens de leeftijdsregels van de catalogus en tellen niet mee in de vergelijking. **[U]** Hun live aanwezigheid staat standaard uit.
-- Er is een korte vragenlijst bij instroom, na de voorjaarstentamens en na juni, plus twee vragen per week. Wie 18 of ouder is, krijgt vragen over stress en druk; 16- en 17-jarigen over studietijd en afleiding. **[U]**
-- Toont in een week 2% of meer van de actieven een schadesignaal, dan kijkt de onderzoeker. Twee weken op rij blokkeert de uitbreiding tot er een oordeel is. **[B]** De 2% is een werkhypothese tot de onderzoeker heeft bepaald wat in tentamenweken normaal is.
-- Heeft de beloonde groep twee weken op rij meer dan twee keer zoveel schadesignalen, bij minstens 40 actieven per groep, dan stoppen punten en catalogus en beoordeelt de onderzoeker. **[U]**
+- De loting, het vaste tegoed en de datum waarop iedereen punten verdient, staan vóór het akkoord in de onboarding. Uitstappen kan altijd, zonder nadeel; het tegoed blijft, maar punten komen niet eerder. **[U]**
+- 16- en 17-jarigen loten niet mee. Zij krijgen beloningen volgens de leeftijdsregels van de catalogus. **[U]** Hun live aanwezigheid staat standaard uit.
+- Er is een korte vragenlijst bij instroom, na de voorjaarstentamens en na juni, plus twee vragen per week. Wie 18 of ouder is, krijgt wekelijks vragen over stress en druk; 16- en 17-jarigen over studietijd en afleiding. **[U]**
+- Toont in een week 2% of meer van de actieven een schadesignaal, dan kijkt de onderzoeker. Twee weken op rij blokkeert de uitbreiding tot er een oordeel is. **[B]** Zo'n alarm kan toeval zijn en is geen bewijs van schade.
+- Is het aandeel studenten met een schadesignaal in de beloonde groep twee weken op rij meer dan twee keer zo hoog, dan stoppen punten en catalogus en beoordeelt de onderzoeker. H1 wordt dan beschrijvend. Dit geldt vanaf 40 actieven per groep en 3 beloonde studenten met een signaal. **[U]**
 - Een tentamendag schort het dagdoel op. We adverteren niet met schaamte. We vragen een lichte ethische toets aan via een partneruniversiteit.
 
 ## Plan en go/no-go
@@ -155,16 +163,16 @@ Staat er op 8 maart nog een poort open, dan start alleen de kalender van 22 maar
 | Moment | Datum | Wat er moet zijn | Gevolg |
 |---|---|---|---|
 | Gesprekken | 1 januari – 28 februari 2027 **[B]** | 10–15 budgethoudergesprekken, elk met het moment waarop budget wordt toegekend | Voeden het commercieel criterium |
-| Basis op orde | Uiterlijk 1 februari **[U]** | Kalenders bevestigd; offertes van advocaat en reviewer; beschrijving van de founder; minimum aan eigen middelen (€12.000, werkhypothese) | Zonder eigen middelen start de pilot niet |
-| Bouw en proef | Uiterlijk 15 februari **[U]** | Poweranalyse; red-teamdag; prijslijst; mail, vragenlijst en groep zonder punten gebouwd; toesteltest | Niet af: de start schuift |
-| Commercieel criterium | Uiterlijk 1 maart (één keer verschoven **[B]**; datum **[U]**) | ≥ 3 getekende intentieverklaringen, elk ≥ €8 per seat per tentamenperiode (of ≥ €24 per jaar) en ≥ 150 seats; minstens één bij een betaler die niet afhangt van een aandringend bestuur; de 10–15 gesprekken zijn gevoerd | Nul: geen pilot. Eén of twee: de pilot mag door, maar er is geen aangetoonde betaler en geen tranche 2. Geen tweede uitstel, geen draai naar werkgevers |
-| Poorten dicht | Uiterlijk 1 maart **[U]** | Rechtspersoon; ondertekende DPIA; advies van de advocaat; code bevroren en gereviewd; A/A-controle; ≥ 5 verenigingen schriftelijk toegezegd; voorregistratie vastgelegd | Eén poort open: de schuifregel geldt |
+| Basis op orde | Uiterlijk 1 februari **[U]** | Rechtspersoon opgericht; kalenders bevestigd; offertes van advocaat en reviewer; beschrijving van de founder; minimum aan eigen middelen (€12.000, werkhypothese) | Zonder eigen middelen start de pilot niet |
+| Bouw en proef | Uiterlijk 15 februari **[U]** | Poweranalyse; red-teamdag; prijslijst; mail, vragenlijst en groep zonder punten gebouwd; toesteltest | Staat dit op 8 maart nog open, dan geldt de schuifregel |
+| Commercieel criterium | 1 maart (één keer verschoven **[B]**; datum **[U]**) | ≥ 3 geldige intentieverklaringen: getekend, ≥ €8 per seat per tentamenperiode (of ≥ €24 per jaar) en ≥ 150 seats; minstens één bij een betaler die niet afhangt van een aandringend bestuur; de gesprekken zijn gevoerd | Geen geldige verklaring: geen pilot, ook niet op 22 maart. Eén of twee, of een andere eis niet gehaald: de pilot mag door, zonder aangetoonde betaler en zonder tranche 2 **[U]** |
+| Poorten dicht | Uiterlijk 1 maart **[U]** | Ondertekende DPIA; advies van de advocaat; code bevroren en gereviewd; A/A-controle; ≥ 5 verenigingen schriftelijk toegezegd; voorregistratie vastgelegd | Staat dit op 8 maart nog open, dan geldt de schuifregel. Voor de loting geldt de juridische poort |
 | Start | 8 maart en 22 maart **[U]** | Alle poorten dicht | — |
-| Lanceringsbesluit | Uiterlijk 3 mei **[U]** | D7 ≥ 25% (minstens één sessie op dag 6–8, registratie in de eerste tien dagen); activatie ≥ 60%; bovengrens van de geschatte fraude onder 5%; schadegrens niet geraakt; beloningen binnen het plafond | **D7 < 15%: geen uitbreiding en geen tranche 2.** Tussen 15% en 25%: hoogstens één herhaling, met een nieuw cohort in de vier weken vóór het junivenster |
-| Gecontroleerde uitbreiding | Mei – augustus | Nieuwe verenigingen op uitnodiging; hoogstens 3.000 maandelijks actieve gebruikers (werkhypothese), daarboven een wachtlijst | Een kanaal met een fraudebovengrens van 5% of meer stopt |
-| Bedrijfsbesluit | 5 – 15 juli **[U]** | Voorwaarden voor tranche 2; uitkomsten H1 en H2; gebruik in de rustige weken; terugkeer van squads; deelnamegraad per vereniging; welzijn | **Gebruik in de rustige weken < 6%: geen tranche 2 en geen opschaling** |
+| Lanceringsbesluit | Uiterlijk 3 mei **[U]** | D7 ≥ 25% in de beloonde groep (minstens één sessie op dag 6–8, registratie in de eerste tien dagen); activatie ≥ 60%; bovengrens van de geschatte fraude onder 5%; geen openstaande blokkade door de schadegrens **[B]** of stop door de vergelijking tussen de groepen **[U]**: de onderzoeker heeft elk alarm beoordeeld; beloningen binnen het plafond | **D7 < 15%: geen uitbreiding en geen tranche 2.** Tussen 15% en 25%: hoogstens één herhaling |
+| Gecontroleerde uitbreiding | Mei – augustus | Nieuwe verenigingen op uitnodiging; hoogstens 3.000 maandelijks actieve gebruikers (werkhypothese), daarboven een wachtlijst | Een kanaal met een fraudebovengrens van 5% of meer stopt, gemeten vanaf 100 gecontroleerde accounts **[U]** |
+| Bedrijfsbesluit | 5 – 15 juli **[U]** | Voorwaarden voor tranche 2; H1; gebruik in de rustige weken; terugkeer van studenten en squads; deelnamegraad per vereniging; welzijn | **Gebruik in de rustige weken < 6%: geen tranche 2 en geen opschaling** |
 
-De fraudesteekproef omvat minstens 240 unieke accounts tot het lanceringsbesluit, plus de prijswinnaars. Hoogstens 5 van de 240 mogen frauduleus zijn. **[B]**
+De fraudesteekproef omvat minstens 240 unieke accounts tot het lanceringsbesluit, plus de prijswinnaars. Hoogstens 5 van de 240 mogen frauduleus zijn. **[B]** Zijn het er meer, dan is er nergens uitbreiding tot een nieuwe steekproef van minstens 240 accounts de grens haalt. **[U]**
 
 ## Verdienmodel en unit economics
 
@@ -177,50 +185,45 @@ De fraudesteekproef omvat minstens 240 unieke accounts tot het lanceringsbesluit
 
 Niet in het model: gesponsorde vertoningen, trekkingen en inzet met geld. Nooit: een abonnement dat een prijzenpot vult.
 
-**Actieve seat.** Een seat met minstens twee sessiedagen per week in de tentamenperiode. Het model rekent met vier tentamenperiodes per studiejaar, samen ongeveer twaalf weken, met 30% actief in die weken en 8% daarbuiten (aannames). Dat geeft ongeveer €120 omzet en €59 marge per actieve student per jaar. Is maar 12% actief, dan betaalt de klant ongeveer €300 per actieve student en bestelt hij waarschijnlijk niet opnieuw. Daarom toetsen we ook een prijs per actieve student. Ter vergelijking, voor een ander product: Yondr rekent ongeveer $30 per leerling (rapport 01, niet geverifieerd).
+**Actieve seat.** Een seat met minstens twee sessiedagen per week in de tentamenperiode. Het model rekent met vier tentamenperiodes per studiejaar, samen ongeveer twaalf weken, met 30% actief in die weken en 8% daarbuiten (aannames). Dat geeft ongeveer €120 omzet en €59 marge per actieve student per jaar. Is maar 12% actief, dan betaalt de klant ongeveer €300 per actieve student en bestelt hij waarschijnlijk niet opnieuw. Daarom toetsen we ook een prijs per actieve student.
 
-**Verkoopkosten.** De eerste vijf contracten verdienen hun verkoopkosten niet in het eerste jaar terug: ongeveer €22,50 per seat, terugverdiend in ongeveer 15 maanden. Start de commerciële kracht in maand 1, dan is het ca. €25,50 en ca. 17 maanden. Het bedrijf hangt dus aan herhaalorders. We verkopen per tentamenperiode, zodat een klant vóór mei 2028 opnieuw kan bestellen.
+**Verkoopkosten.** De eerste vijf contracten verdienen hun verkoopkosten niet in het eerste jaar terug: ongeveer €22,50 per seat, terugverdiend in ongeveer 15 maanden. Start de commerciële kracht in maand 1, dan is het ca. €25,50 en ca. 17 maanden. Het bedrijf hangt dus aan herhaalorders.
 
-**Break-even.** Het financierbare punt van 2.500 seats is geen break-even. **[B]** Die seats dekken ongeveer 27% van de kosten in het zuinigste scenario (ca. €13.840 per maand), bij €36 per seat. Break-even ligt daar bij ongeveer 9.300 seats van €36 of 16.700 seats van €24, als klanten alle vier de periodes bestellen. Bestellen ze er twee, dan is ongeveer het dubbele nodig. Met het volle team ligt break-even hoger. Het punt laat dus vraag zien, geen bedrijf dat zichzelf draagt.
+**Break-even [U].** Het financierbare punt van 2.500 seats is geen break-even. Die seats dekken in het zuinigste scenario (ca. €13.840 per maand) ongeveer 27% van de kosten bij €36 per seat en ongeveer 15% bij €24. Break-even ligt daar bij ongeveer 9.300 seats van €36 of 16.700 seats van €24, als klanten alle vier de periodes bestellen. Bestellen ze er twee, dan is ongeveer het dubbele nodig. Met het volle team ligt break-even hoger.
 
 ## Groei
 
 Verenigingen brengen de eerste gebruikers, squads de volgende. Onze hypothese is dat wie via een vriend komt, vaker terugkomt. De squad is voor iedereen de standaardingang **[U]**, dus we vergelijken squad en solo alleen beschrijvend. De belangrijkste groeimaat is het aandeel squads dat in juni weer actief is.
 
-Na het lanceringsbesluit groeien we alleen op uitnodiging van nieuwe verenigingen, tot wat het budget draagt. Referrals belonen we in punten, die pas vrijkomen na drie sessies van de genodigde en na zijn wachttijd. Ambassadeurs zijn 18 of ouder, werken met een contract en worden betaald per gebruiker die op dag 14 minstens vijf sessies en een bevestigd instellingsadres heeft (werkhypothese €5 per gebruiker, hoogstens 40 gebruikers per ambassadeur per maand). Zonder fiscale route en getekende overeenkomst betalen we geen ambassadeurs. Vóór elke uitbetaling controleren we vijf accounts per ambassadeur. Studenten delen uren en streaks, nooit bedragen. We staan niet op cashback- of "verdien geld"-platforms.
+Na het lanceringsbesluit groeien we alleen op uitnodiging van nieuwe verenigingen, tot wat het budget draagt. Uitnodigen levert punten op, maar pas na de voorjaarstentamens **[U]**, na drie sessies van de genodigde en na zijn wachttijd. Ambassadeurs zijn 18 of ouder en krijgen betaald per gebruiker die op dag 14 minstens vijf sessies en een bevestigd instellingsadres heeft (werkhypothese €5, hoogstens 40 gebruikers per maand). Zonder fiscale route en getekend contract betalen we niet, en vóór elke uitbetaling is er een steekproef. Studenten delen uren en streaks, nooit bedragen.
 
 ## Wat het bewijs zegt
 
-Het bewijs voor belonen van inputs is zwak tot matig en tegenstrijdig: de gepubliceerde versie van Fryer 2011 vond in geen enkele stad een statistisch aantoonbaar effect. Belonen voor cijfers pakte voor zwakkere studenten negatief uit (Leuven e.a. 2010). Inputs belonen is dus de voorzichtige keuze, geen bewezen keuze (rapport 08). Beloningen moeten direct volgen. Kleine geldbedragen en een zichtbaar stukloon kunnen slechter werken dan niets. Daarom staan dagdoel en weekprestatie voorop en publiceren we de waarde per punt alleen intern. Openbare individuele ranglijsten kunnen averechts werken, dus vergelijking blijft in de squad.
+Het bewijs voor belonen van inputs is zwak tot matig en tegenstrijdig: de gepubliceerde versie van Fryer 2011 vond in geen enkele stad een statistisch aantoonbaar effect. Belonen voor cijfers pakte voor zwakkere studenten negatief uit (Leuven e.a. 2010). Inputs belonen is dus de voorzichtige keuze, geen bewezen keuze (rapport 08). Kleine geldbedragen kunnen slechter werken dan niets. Daarom staan dagdoel en weekprestatie voorop.
 
 Verwacht geen groot effect. In Patel e.a. 2016 gaf een gewone winstbeloning 5 punten verschil, en dat was niet significant (rapport 08). Om zo'n verschil met 80% kans te zien, hebben wij ongeveer 1.070 deelnemers nodig. We rekenen op 300 tot 800. Een uitkomst zonder significant verschil is dus een reële mogelijkheid.
 
 ## Juridisch
 
-Punten met een vaste ratio en zonder uitbetaling in geld, en verdiende prijzen op een vooraf bekende drempel, zijn volgens onze lijn geen kansspel. Die lijn is nog niet door een advocaat bevestigd. Door de prijs voor de eerste plaats te schrappen, vervalt de juridische vraag over een rangprijs. **[U]**
+Punten met een vaste ratio en zonder uitbetaling in geld, en verdiende prijzen op een vooraf bekende drempel, zijn volgens onze lijn geen kansspel. Die lijn is nog niet door een advocaat bevestigd. Zolang er geen hoofdprijs is, is de vraag over een rangprijs niet nodig. **[U]**
 
-Vier punten moeten naar de advocaat, met advies uiterlijk 1 maart **[U]**:
+De advocaat krijgt eerst twee vragen, met advies uiterlijk 1 maart **[U]**:
 
-- **De loting.** De bestaande vraag gaat uit van groepen met dezelfde maximale beloning. In de nieuwe opzet is dat niet zo: de loting bepaalt wie punten kan verdienen.
-- **De verenigingsprijs.** De bestaande vraag noemt een drempelprijs van hoogstens €75. Het nieuwe bedrag is €300.
-- **De uitstapregel.** Uitstappen uit het onderzoek kan altijd, maar geeft niet eerder punten.
-- **De vragenlijst voor 16- en 17-jarigen.** Kunnen zij zelf toestemming geven voor vragen over welzijn, en geldt de beperking tot studietijd en afleiding ook voor de vragenlijsten op vaste momenten (vragen 9a en 9e)?
+- **De loting.** Klopt het dat loten geen kansbepaling is zolang geen groep een hogere maximale beloning heeft?
+- **De verenigingsprijs.** De conceptvoorwaarden begrenzen de drempelprijs op €75. De €300 is nieuw.
 
-De rechtspersoon, de ondertekende DPIA en het advies van de advocaat moeten er uiterlijk op 1 maart zijn. **[U]** Of er in november of december stukken bij de advocaat zijn ingediend, is niet bekend. De conceptvoorwaarden en de DPIA gaan nog uit van de oude opzet en worden aangepast.
+Daarna volgen onder meer de uitstapregel en de vragenlijst voor 16- en 17-jarigen (vragen 9a en 9e). De DPIA-ondersteuning, de codereview en de statisticus krijgen pas opdracht na de eerste geldige intentieverklaring. **[U]** De conceptvoorwaarden en de DPIA gaan nog uit van de oude opzet en worden aangepast.
 
 ## Risico's
 
-De risico's van het experiment zelf (meetvervuiling, te weinig deelnemers, schade voor deelnemers) staan bij "De pilot".
+De risico's van het experiment en de schuifregel staan bij "De pilot".
 
 | Risico | Hoe we het begrenzen |
 |---|---|
-| Niemand betaalt, of alleen symbolisch | Eerst gesprekken, dan de pilot. Nul intentieverklaringen: geen pilot. Tranche 2 vraagt een getekende opdracht van ≥ €4.000 of ≥ 500 seats bij een onafhankelijke betaler, of twee opdrachten |
-| De verkoop duurt langer | 21 maanden runway zonder omzet; contracten per periode. Op 1 september 2027 nog geen opdracht: we stoppen met ca. €49.700, min de kosten tot het besluit |
-| De bouw of een poort is niet op tijd klaar | Schuifregel: 8 maart, anders 22 maart, anders geen voorjaarspilot |
-| De founder is de eerste maanden alleen | Pilotbeheerder van maart tot en met juli. De meeste uren van de founder zijn nog niet geschat; dat gebeurt vóór 1 februari. Bij krapte schuift eerst bouwwerk dat de pilot niet nodig heeft, dan de start volgens de schuifregel, nooit een poort (voorstel strategieteam) |
-| Eigen middelen schieten tekort | Minimum €12.000 (werkhypothese); is de ronde op 8 maart niet gesloten, dan ca. €24.500. Is dat er niet, dan start de pilot niet |
-| Opal for Schools, zelfbouw of WhatsApp | Kanaal en rivaliteit; antwoorden van budgethouders vastgelegd |
-| Fraude rond prijs, catalogus en ambassadeurs | Extern ledental; één account per instellingsadres; steekproef bij alle winnaars; controle op overlappende sessies op één toestel; wachttijd; geen geld op het web |
+| Niemand betaalt, of alleen symbolisch | Eerst gesprekken, dan de pilot. Geen geldige intentieverklaring: geen pilot. Tranche 2 vraagt een getekende opdracht met een ondergrens |
+| De verkoop duurt langer | 21 maanden runway zonder omzet als beide tranches vrijkomen; contracten per periode. Op 1 september 2027 nog geen opdracht: we stoppen, met ca. €46.700 over |
+| De founder is de eerste maanden alleen | Pilotbeheerder van maart tot en met juli. De meeste uren van de founder zijn nog niet geschat; dat gebeurt vóór 1 februari (voorstel strategieteam) |
+| Fraude rond prijs, catalogus en ambassadeurs | Extern ledental; één account per instellingsadres; steekproef bij alle winnaars; controle op overlappende sessies op één toestel; wachttijd, ook voor het vaste tegoed; geen geld op het web |
 | Batterij, schermvergrendeling en iOS-gedrag | Toesteltest per platform vóór 15 februari |
 | Regels van Apple en Google | Entitlement vroeg aanvragen, ontwerp vooraf voorleggen, beleid lezen vóór de Android-bouw |
 
@@ -234,7 +237,7 @@ De risico's van het experiment zelf (meetvervuiling, te weinig deelnemers, schad
 - **Eerdere ervaring in verkopen** (aan wie, welke omvang): [in te vullen door de founder]
 - **Waarom deze founder voor dit probleem:** [in te vullen door de founder]
 
-**Eigen middelen vóór de ronde.** Het minimum is **€12.000** (werkhypothese) voor DPIA, advocaat, codereview en fraudesteekproef. Is de ronde op 8 maart niet gesloten, dan betaalt de founder ook de pilotbeheerder (€7.500) en de pilotbeloningen (€5.000): samen ca. €24.500. **[U]** Totaal beschikbaar: **[invulkader, door de founder in te vullen]**.
+**Eigen middelen vóór de ronde [U].** Het minimum is **€12.000** (werkhypothese) voor DPIA, advocaat, codereview en fraudesteekproef. Is de ronde op 8 maart niet gesloten, dan betaalt de founder ook de pilotbeheerder (€7.500) en de pilotbeloningen (€8.000): samen hoogstens ca. €27.500. De offertes geven het precieze bedrag. Is dat er niet, dan start de pilot niet. Totaal beschikbaar: **[invulkader, door de founder in te vullen]**.
 
 ## Team en vraag
 
@@ -251,56 +254,53 @@ De risico's van het experiment zelf (meetvervuiling, te weinig deelnemers, schad
 | Onderzoek en meting | €8.000 |
 | Campus, ambassadeurs, creators | €50.000 |
 | Gratis laag, zonder pilotprijzen | €13.500 |
-| Pilotbeloningen | €5.000 |
+| Pilotbeloningen | €8.000 |
 | Infrastructuur, tooling, verzekeringen | €21.000 |
 | Pilotbeheerder, maart – juli 2027 | €7.500 |
-| Buffer (3,3%) | €18.500 |
+| Buffer (2,8%) | €15.500 |
 | **Totaal** | **€560.000** |
 
-De begroting rekent in elk scenario met nul omzet. Na het financierbare punt is er zes maanden runway. De buffer is dun. Start de commerciële kracht in maand 1, dan kost dat €7.500 extra. Gaat dat van de buffer af, dan blijft €11.000 over (ca. 2,0%).
+De begroting rekent in elk scenario met nul omzet. Na het financierbare punt is er zes maanden runway. De buffer is dun. Start de commerciële kracht in maand 1, dan kost dat €7.500 extra. Gaat dat van de buffer af, dan blijft €8.000 over (ca. 1,4%).
 
-**Salarissen.** Ze zijn aannames, en de founder betaalt in jaar 1 onder de markt. Zijn de teamkosten over de hele periode 20% hoger, dan kost dat ca. €78.300. Na het punt blijft dan ruim drieënhalve maand runway over in plaats van zes (rekensom: ca. €59.800 tekort na de buffer, bij gemiddeld ca. €26.700 kosten per maand).
+**Salarissen.** Ze zijn aannames, en de founder betaalt in jaar 1 onder de markt. Zijn de teamkosten over de hele periode 20% hoger, dan kost dat ca. €78.300. Na de buffer is er dan ca. €62.800 tekort. Bij gemiddeld ca. €26.700 kosten per maand blijft na het punt ruim drieënhalve maand runway over in plaats van zes (rekensom).
 
 | Tranche | Bedrag | Dekt | Voorwaarde |
 |---|---|---|---|
 | 1 | €200.000 | Maart – augustus 2027: pilot, lanceringsbesluit, gecontroleerde uitbreiding, junimeting, juridische trajecten, eerste verkoop | Bij sluiting |
-| 2, vol | €360.000 | September 2027 – november 2028: verkoop per tentamenperiode, herhaalorders, native (eerst Android UsageStats, dan iOS), gesprekken over een tweede land | (a) tot en met (d) gehaald, met een opdracht vóór 1 mei 2027; geen stopregel geraakt |
-| 2, beperkt | €180.000 | Dezelfde periode en dezelfde verkoop; van native alleen Android UsageStats, door de full-stack engineer **[U]** | (a) tot en met (d) gehaald, met een opdracht tussen 1 mei en 1 september 2027; geen stopregel geraakt |
+| 2, vol | €360.000 | September 2027 – november 2028: verkoop per tentamenperiode, herhaalorders, native (eerst Android UsageStats, dan iOS **[U]**), gesprekken over een tweede land | (a) tot en met (d) gehaald, met een opdracht vóór 1 mei 2027; geen stopregel geraakt **[I]** |
+| 2, beperkt | €180.000 | Dezelfde periode en dezelfde verkoop; van native alleen Android UsageStats, door de full-stack engineer **[U]** | (a) tot en met (d) gehaald, met een opdracht van 1 mei tot en met 1 september 2027; geen stopregel geraakt **[I]** |
 
-De eerste zes maanden kosten ca. €150.300. Van tranche 1 blijft dan ca. €49.700 over.
+De eerste zes maanden kosten ca. €153.300. Van tranche 1 blijft dan ca. €46.700 over.
 
-**Als het commercieel criterium op 1 maart niet is gehaald.** Maand 1 valt samen met die datum. Dan geldt:
-
-- Nul intentieverklaringen: er is geen pilot en geen tranche 2.
-- Eén of twee: de pilot mag door, maar tranche 2 komt er niet.
-
-Tranche 1 heeft nu geen andere voorwaarde dan de sluiting. Of de sluiting wacht op de uitkomst van 1 maart, en wat er met de €200.000 gebeurt als de pilot niet doorgaat, is niet afgesproken. Dat is een open punt voor de founder vóór de sluiting. Elke regel hierover vraagt instemming van de investeerder. **[I]**
+**Open punt vóór de sluiting.** Tranche 1 heeft geen andere voorwaarde dan de sluiting, en maand 1 valt samen met het commercieel criterium van 1 maart. Of de sluiting op die uitkomst wacht, en wat er met de €200.000 gebeurt als de pilot niet doorgaat, is niet afgesproken. De founder moet dat met de investeerder regelen.
 
 ### Voorwaarden voor tranche 2
 
-- **(a) Opdracht.** Minstens één getekende opdracht van ≥ €4.000 of ≥ 500 seats bij een onafhankelijke betaler, of twee getekende opdrachten. De datum bepaalt het bedrag: vóór 1 mei 2027 €360.000, tussen 1 mei en 1 september €180.000, later of niet geen tranche 2.
+**Er is geen instemming van de investeerder vastgelegd. Deze voorwaarden zijn dus een voorstel en niet afgesproken. [I]**
+
+- **(a) Opdracht.** Een onvoorwaardelijk getekende opdracht van ≥ €4.000 of ≥ 500 seats bij een onafhankelijke betaler. Of twee opdrachten die elk aan de ondergrens van een geldige intentieverklaring voldoen, waarvan minstens één bij een onafhankelijke betaler. De laatste benodigde handtekening bepaalt het bedrag: vóór 1 mei 2027 €360.000, van 1 mei tot en met 1 september €180.000, later of niet geen tranche 2.
 - **(b) Intentieverklaringen.** Het commercieel criterium van 1 maart is gehaald.
-- **(c) Terugkeer in juni.** Minstens 25% van de voorjaarsactieven in de beloonde groep heeft minstens één sessiedag in het junivenster. Voorjaarsactief is wie minstens twee sessiedagen had in de prijsperiode.
-- **(d) D7.** Minstens 25% van het eerste cohort, met hoogstens één herhaling bij een uitkomst tussen 15% en 25%.
+- **(c) Terugkeer in juni.** Minstens 25% van de voorjaarsactieven, uit beide groepen, heeft minstens één sessiedag in het junivenster. Voorjaarsactief is wie 18 jaar of ouder is, is geloot en minstens twee sessiedagen had in de prijsperiode.
+- **(d) D7.** Minstens 25% van het eerste cohort (registratie in de eerste tien dagen) in de beloonde groep, want dat is het product dat we verkopen. Tussen 15% en 25% is hoogstens één herhaling mogelijk: minstens 100 nieuwe, beloonde deelnemers buiten het experiment, uiterlijk begonnen op 31 mei. Lukt dat niet, dan is (d) niet gehaald. **[U]**
 
-Daarnaast gelden drie stopregels: D7 onder 15%, gebruik in de rustige weken na de tentamens onder 6%, en de regels voor deelnemersbescherming.
+Daarnaast gelden drie stopregels: D7 onder 15%, gebruik in de rustige weken na de tentamens onder 6%, en een schriftelijk oordeel van de onderzoeker dat het product schade veroorzaakt of dat er geen uitbreiding mag komen.
 
-**Voorstel aan de investeerder [I].** Twee voorwaarden uit november vervallen in ons voorstel:
+**We vragen de investeerder uiterlijk 1 maart 2027 schriftelijk om instemming met zes wijzigingen samen [I]:**
 
-- **20% gebruik buiten het seizoen.** Het product richt zich op tentamenperiodes. We rapporteren dit gebruik nog wel, en de stopregel van 6% blijft.
-- **De toets op blijvend gedrag, die de omvang van tranche 2 bepaalde.** Die toets eindigde naar verwachting meestal onbeslist. De omvang hangt nu aan de datum van de opdracht.
+1. Twee voorwaarden vervallen: 20% gebruik buiten het seizoen en de toets op blijvend gedrag.
+2. De omvang van tranche 2 hangt aan de datum van de opdracht. Ook de founder moet deze verdeling nog bevestigen. **[U]**
+3. (b) schuift van 19 januari naar 1 maart, met de gevolgen uit de go/no-go-tabel.
+4. (c) meet juni in plaats van april, bij beide groepen en met een nieuwe definitie van actief.
+5. (d) beslist op de beloonde groep.
+6. Twee opdrachten onder (a) krijgen een ondergrens.
 
-Ook deze wijzigingen vragen zijn instemming **[I]**:
+Vervalt de loting, dan vragen we ook instemming met (c) en (d) voor alle deelnemers van 18 jaar en ouder (zie de juridische poort bij "De pilot"). **[I]**
 
-- de latere datum van (b), van 19 januari naar 1 maart;
-- de meting van (c) in juni, met de nieuwe definitie van voorjaarsactief;
-- het latere cohort voor (d).
+Zonder instemming op 1 maart blijven de voorwaarden voor tranche 2 niet afgesproken.
 
-De investeerder heeft hier nog niet mee ingestemd. De founder vraagt zijn instemming uiterlijk 1 maart 2027 (voorregistratie §11).
+**Onzeker en krap.** Bij 300 tot 800 deelnemers zijn er ongeveer 105 tot 280 voorjaarsactieven (aanname: 35%). Is de ware terugkeer precies 25%, dan is de kans op halen ongeveer de helft. Bij 30% halen we de lat in ongeveer 86% tot 97% van de gevallen. We rapporteren het interval erbij. (c) meet terugkeer met punten, een verenigingsprijs en nieuwe tentamens, dus geen blijvend gedrag.
 
-**Onzeker en krap.** Voorwaarde (c) is met onze aantallen onzeker. Bij 300 tot 800 deelnemers zijn er ongeveer 52 tot 140 voorjaarsactieven in de beloonde groep (aanname). Is de ware terugkeer precies 25%, dan is halen vrijwel een muntworp. Bij 35% halen we de lat in 95% tot 100% van de gevallen. We rapporteren het interval erbij.
-
-Voorwaarde (a) is krap. Vóór 1 mei heeft een betaler hoogstens de eerste voorjaarscijfers en geen junicijfers. Een opdracht tussen 1 mei en 1 september is waarschijnlijker. Reken dus eerder op de beperkte tranche.
+Voorwaarde (a) is krap. Vóór 1 mei heeft een betaler hoogstens de eerste voorjaarscijfers en geen junicijfers. Reken dus eerder op een latere opdracht en de beperkte tranche.
 
 ### Scenario's
 
@@ -309,9 +309,9 @@ Voorwaarde (a) is krap. Vóór 1 mei heeft een betaler hoogstens de eerste voorj
 | 1. Basis: opdracht vóór 1 mei 2027 | Op zijn vroegst de junitentamens van 2027 (maand 4) | Haalbaar | Volle tranche; volgende ronde ophalen met zes maanden runway |
 | 2. Eerste omzet twee keer zo laat, opdracht wel vóór 1 mei 2027 | September 2027 (maand 7) | Haalbaar met een herhaalorder vóór mei 2028 | Als 1, met minder marge in de tijd |
 | 3. Budgetten voor 2027/'28 zijn al verdeeld | September 2028 (maand 19) | Niet haalbaar | Op 1 september 2027 nog geen opdracht: **stoppen**. Wel een opdracht, maar met start in september 2028: **overbruggen** alleen als er vóór mei 2028 opdrachten voor ≥ 2.500 seats liggen, anders stoppen (voorstel strategieteam; besluit founder) |
-| 4. Beperkte tranche: opdracht tussen 1 mei en 1 september 2027 | September 2027 of later in studiejaar 2027/'28 | Haalbaar als de eerste periode in het najaar valt; anders blijft alleen het voorjaar van 2028 over voor de herhaalorder | Zes maanden runway na het punt; begroting hieronder |
+| 4. Beperkte tranche: opdracht van 1 mei tot en met 1 september 2027 | September 2027 of later in studiejaar 2027/'28 | Haalbaar als de eerste periode in het najaar valt; anders blijft alleen het voorjaar van 2028 over voor de herhaalorder | Zes maanden runway na het punt; begroting hieronder |
 
-**Beperkte tranche per post** (maand 7–21, rekensommen en aannames). Beschikbaar: €180.000 plus ca. €49.700 uit tranche 1, samen ca. €229.700.
+**Beperkte tranche per post** (maand 7–21, rekensommen en aannames). Beschikbaar: €180.000 plus ca. €46.700 uit tranche 1, samen ca. €226.700.
 
 | Post | Zonder native engineer, ongewijzigd | Beperkte tranche |
 |---|---|---|
@@ -322,29 +322,22 @@ Voorwaarde (a) is krap. Vóór 1 mei heeft een betaler hoogstens de eerste voorj
 | Campus, ambassadeurs, creators | ca. €35.700 | ca. €700 |
 | Gratis laag (geen catalogus voor nieuwe gebruikers) | ca. €10.500 | ca. €1.400 |
 | Infrastructuur | €15.000 | €10.500 |
-| Buffer | €18.500 | ca. €13.800 |
-| **Totaal** | **ca. €304.700** | **ca. €221.400** |
+| Buffer | €15.500 | ca. €13.800 |
+| **Totaal** | **ca. €301.700** | **ca. €221.400** |
 
-Er blijft ca. €8.300 onbegroot, bedoeld voor juridisch en fiscaal. **[U]** Start de commerciële kracht in maand 1, dan gaat daar €7.500 van af en blijft ca. €800 over.
+Er blijft ca. €5.300 onbegroot, bedoeld voor juridisch en fiscaal. **[U]** Start de commerciële kracht in maand 1, dan kost dat €7.500 en is er ca. €2.200 tekort (rekensom). Waar dat vandaan komt, is niet besloten.
 
 ## Wat ons van gedachten doet veranderen
 
+De gevolgen van H1, de juridische poort, de stopregels en de voorwaarden staan hierboven. Daarnaast geldt:
+
 | Wat we zien | Wat we doen |
 |---|---|
-| Geen enkele intentieverklaring op 1 maart | Geen pilot |
 | Budgethouders kiezen Opal for Schools, zelfbouw of WhatsApp | Kanaal en rivaliteit houden bij de betaler geen stand; we herzien de route |
 | Op 22 maart minder dan vijf toegezegde verenigingen | Geen voorjaarspilot; we herzien het plan en de wedge |
-| Geen enkele vereniging haalt in de pilot de drempel voor de prijs (gemiddelde deelnamegraad van 25%, werkhypothese) | Het kanaal werkt niet zoals gedacht; we herzien de wedge (voorstel, te bevestigen door de founder) |
-| Studenten met beloning halen hun dagdoel significant minder vaak | De individuele beloningslaag gaat eruit |
-| Geen significant verschil tussen de groepen | We claimen geen effect en breiden de beloningslaag niet uit |
-| Het verschil verdwijnt zonder verdachte accounts, of zelfgerapporteerde studietijd wijst de andere kant op | We melden dat het effect meetvervuiling kan zijn |
-| D7 onder 15%, of na één herhaling nog onder 25% | Geen uitbreiding en geen tranche 2 |
-| Gebruik in de rustige weken onder 6% | Geen tranche 2 en geen opschaling |
-| Terugkeer in juni onder 25% | Geen tranche 2 |
-| Op 1 september 2027 nog geen getekende opdracht | Geen tranche 2; we stoppen |
-| Fraudebovengrens op of boven 5% | Geen uitbreiding in dat kanaal, of het kanaal stopt |
+| Geen enkele vereniging haalt de drempel voor de prijs (25% deelname, werkhypothese) | Het kanaal werkt niet zoals gedacht; we herzien de wedge (voorstel, te bevestigen door de founder) |
 | Minder dan 30% actieve seats bij de eerste klanten | We stappen over op een prijs per actieve student |
-| Minder dan 5% van de studenten die na 30 dagen actief zijn, meldt zich voor Plus | Plus verdwijnt uit deze pitch |
+| Minder dan 5% van het eerste cohort met een sessiedag in de rustige weken toont interesse in Plus | Plus verdwijnt uit deze pitch |
 
 ## Wijzigingslog
 
@@ -410,12 +403,16 @@ Er blijft ca. €8.300 onbegroot, bedoeld voor juridisch en fiscaal. **[U]** Sta
 - Deelnemersbescherming: het uitbreidingscohort en 16- en 17-jarigen verdienen in een rustsquad persoonlijk punten, in de woorden van het besluit (jurist; gedragswetenschapper S2).
 - Marktomvang: ARR alleen als ambitiemaat, niet in de rapportage (lezing strategieteam van investeerder S4).
 
-**Voorjaarspilot, 28 december 2026.** Herzien volgens `docs/pilot/besluit-voorjaarspilot.md`. Versie v5.
+**Voorjaarspilot, 28 december 2026.** Herzien volgens `docs/pilot/besluit-voorjaarspilot.md`, versie 1.1. Versie v5.
 
 - Eén sectie "Wat er sinds november veranderde" vervangt de drie secties per ronde, met de redenen voor de nieuwe opzet.
-- Nieuwe sectie "De pilot": één experiment (met of zonder punten en catalogus) in de voorjaarstentamens, terugkeer gemeten in juni, wat de toets wel en niet kan aantonen, en de meetvervuiling. De vier oude experimenten en de toets op blijvend gedrag zijn uit de tekst.
+- Nieuwe sectie "De pilot": één experiment (met of zonder punten en catalogus) tot en met de voorjaarstentamens, een gelijk maximum van €5 per groep, het startdoel als basis voor H1, terugkeer gemeten in juni, wat de toets wel en niet kan aantonen, en de meetvervuiling. De vier oude experimenten en de toets op blijvend gedrag zijn uit de tekst.
+- De claim bij H1 staat letterlijk in de pitch, met de voorwaarde dat het verschil ook zonder verdachte accounts blijft.
+- Juridische poort: zonder positief advies over de loting op 1 maart wordt er niet geloot en vervalt H1. Voor dat geval staat er een voorstel voor (c) en (d).
+- Loting per persoon, met gemengde squads als mogelijkheid; voorwaarden en dekking van het vaste tegoed en de catalogus.
+- Go/no-go: de schuifregel kijkt op 8 maart. Een alarm over schadesignalen blokkeert tot de onderzoeker heeft geoordeeld. De Plus-drempel volgt de definitie uit de voorregistratie.
 - "Het inzicht" en de verdediging beloven geen blijvend gedrag meer; de verdediging rust op kanaal en rivaliteit.
-- Commercieel criterium van 19 januari naar 1 maart 2027, met dezelfde inhoud. Voorwaarden voor tranche 2 heten nu (a)–(d); het vervallen van twee voorwaarden en de nieuwe meetmomenten zijn een voorstel aan de investeerder.
-- Begroting en scenario's met maand 1 in maart 2027; restant tranche 1 ca. €49.700; break-even opgenomen.
-- Vier punten benoemd voor de advocaat: de loting met ongelijke beloning, de hoogte van de verenigingsprijs, de uitstapregel en de vragenlijst voor 16- en 17-jarigen.
+- Commercieel criterium van 19 januari naar 1 maart 2027, met een definitie van een geldige verklaring. Voorwaarden voor tranche 2 heten nu (a)–(d); de zes wijzigingen waarvoor instemming van de investeerder wordt gevraagd, staan in één lijst.
+- Begroting en scenario's met maand 1 in maart 2027: pilotbeloningen €8.000, buffer €15.500, restant tranche 1 ca. €46.700, eigen middelen hoogstens ca. €27.500. Salarisgevoeligheid en beperkte tranche herrekend; break-even opgenomen.
+- De advocaat krijgt eerst twee vragen: de loting en de hoogte van de verenigingsprijs.
 - Ingekort en waar mogelijk in tabellen gezet.
