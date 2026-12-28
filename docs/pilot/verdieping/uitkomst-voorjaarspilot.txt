@@ -1,0 +1,30 @@
+== 1. Kleinste detecteerbare verschil, beloond tegenover niet beloond (80% power, tweezijdig 5%) ==
+  300 deelnemers: dagdoelen 9.4 procentpunt; terugkeer in juni (basis 25%) 16.3 procentpunt
+  550 deelnemers: dagdoelen 7.0 procentpunt; terugkeer in juni (basis 25%) 12.1 procentpunt
+  800 deelnemers: dagdoelen 5.8 procentpunt; terugkeer in juni (basis 25%) 10.0 procentpunt
+  nodig voor 5 procentpunt meer dagdoelen: 1067 deelnemers
+  nodig voor 10 procentpunt meer dagdoelen: 267 deelnemers
+  nodig voor 16 procentpunt meer dagdoelen: 104 deelnemers
+
+== 2. Terugkeer in juni, lat 25%, beloonde arm (35% van de deelnemers is voorjaarsactief) ==
+  300 deelnemers -> 52 voorjaarsactieven; 95%-interval rond de lat 14%-39%; haalt de lat bij ware waarde 20%: 23%, 25%: 55%, 30%: 83%, 35%: 95%
+  550 deelnemers -> 96 voorjaarsactieven; 95%-interval rond de lat 17%-35%; haalt de lat bij ware waarde 20%: 14%, 25%: 54%, 30%: 88%, 35%: 99%
+  800 deelnemers -> 140 voorjaarsactieven; 95%-interval rond de lat 18%-33%; haalt de lat bij ware waarde 20%: 9%, 25%: 53%, 30%: 92%, 35%: 100%
+
+== 3. Fraudesteekproef van 240 unieke accounts (6 weken x 40) ==
+  hoogstens 5 fraudeurs; haalt de grens bij ware fraude 1%: 97%, 2%: 65%, 3%: 27%
+
+== 4. Schadegrens 2%: kans op een vals alarm in zes weken ==
+  100 wekelijks actieven, normaal 1%: een week erboven 84%; twee weken op rij 27%
+  200 wekelijks actieven, normaal 1%: een week erboven 60%; twee weken op rij 9%
+  300 wekelijks actieven, normaal 1%: een week erboven 41%; twee weken op rij 3%
+
+== 5. Beloningsbudget gelijk aan het verkochte product ==
+  contract van 500 seats: EUR 1350 per periode, min EUR 300 verenigingsprijs, gedeeld door 150 actieven = EUR 7.00 per actieve student per periode
+  800 deelnemers: 140 actieven x EUR 7 x 2 periodes = EUR 1960 (plafond EUR 2.000); vijf verenigingen x EUR 300 x 2 = EUR 3000
+
+== 6. Begroting ==
+  totaal 560000 {'team': 391500, 'juridisch': 45000, 'onderzoek': 8000, 'campus': 50000, 'gratis_laag': 13500, 'pilotbeloningen': 5000, 'infra': 21000, 'pilotbeheerder': 7500, 'buffer': 18500} buffer 3.3%
+  maand 1-6: 150300; restant tranche 1: 49700; met EUR 180.000: 229700
+  maand 7-21 zonder native, ongewijzigd: 304700; beperkte tranche: 221400; onbegroot 8300
+  2.500 seats dekken 27% van de kosten bij een beperkte tranche; break-even 9320 seats (EUR 36) of 16675 (EUR 24)
