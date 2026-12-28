@@ -10,6 +10,8 @@ Focus-app voor studenten: samen focussen in een squad, met punten voor focustijd
 
 ## Status
 
+**Nieuwe pilotopzet (28 december 2026).** De pilot start in maart 2027 in plaats van december of januari, met één experiment. Leidend is `docs/pilot/besluit-voorjaarspilot.md`; de code, het productplan, de specificatie, de DPIA en de juridische concepten volgen nog de oude opzet.
+
 **Eind-QA afgerond (5 november 2026): de web-MVP draait end-to-end op de demo-seed.** Het rapport staat in `docs/build/QA.md`, met de screenshots in `docs/build/screenshots/`.
 
 Verificatie op een schone stand:

@@ -87,14 +87,14 @@ Andere faculteiten wijken af: Rechten in Groningen heeft tentamens en herkansing
 | Beloond significant lager | De individuele beloningslaag gaat er vanaf het najaar uit. De voorwaarden van tranche 2 gaan dan opnieuw naar de investeerder, omdat juni een ander product mat. De uitbetaling wacht tot de investeerder schriftelijk beslist, uiterlijk 1 september |
 | Geen significant verschil | De pitch claimt geen effect van belonen; de beloningslaag wordt niet uitgebreid |
 
-Wordt H1 beschrijvend (§5), dan geldt de rij "geen significant verschil". Gevolgen gaan pas in na het bedrijfsbesluit in juli; tot dan gebruikt niemand uitkomsten per arm, ook niet in de verkoop. Behalve bij "significant lager" heeft H1 geen invloed op tranche 2.
+Wordt H1 beschrijvend (§5), dan geldt de rij "geen significant verschil". Gevolgen gaan pas in na het bedrijfsbesluit in juli; tot dan gebruikt niemand uitkomsten per arm, ook niet in de verkoop. Twee uitzonderingen: D7 van de beloonde arm voor het lanceringsbesluit en de schadecijfers per arm voor de onderzoeker. Behalve bij "significant lager" heeft H1 geen invloed op tranche 2.
 
 ## 4. Beloningen
 
 | Post | Bedrag | Regel **[U]** |
 |---|---|---|
 | Verenigingsprijs | €300 per vereniging per periode; vijf verenigingen, twee periodes: **€3.000** | Eén prijs in natura voor elke vereniging die de drempel haalt (25% deelname, werkhypothese uit de challengevoorwaarden). Geen hoofdprijs voor de eerste plaats; de ranglijst gaat om de eer. Een zesde vereniging kan alleen als €600 extra vooraf gedekt is |
-| Catalogus beloonde arm, tot en met T | **€1.000** | Hoogstens €5 per persoon; genoeg voor 200 deelnemers die het maximum halen. Is de post op, dan vult de buffer aan (hoogstens €1.000), zodat iedereen die €5 verdient ze ook krijgt |
+| Catalogus beloonde arm, tot en met T | **€1.000** | Hoogstens €5 per persoon; genoeg voor 200 deelnemers die het maximum halen. Is de post op, dan vult de buffer aan (hoogstens €1.000), zodat iedereen die €5 verdient ze ook krijgt. Deze reserve hoort bij de vooraf vastgelegde voorraad |
 | Vast tegoed niet-beloonde arm, na T | **€2.000** | €5 per persoon, 400 deelnemers bij een pilot van 800 |
 | Catalogus van T + 1 tot en met J, alle deelnemers | **€2.000** | €7 per voorjaarsactieve deelnemer: €10,80 ÷ 4 × 500 seats = €1.350, min €300 prijs, gedeeld door 150 actieven in het product dat we verkopen |
 | **Totaal** | **€8.000** | Gelijk aan de oude posten samen (€1.500 + €4.000 + €2.500) |
@@ -141,7 +141,9 @@ De conceptvoorwaarden (A6, A13) begrenzen de drempelprijs op €75. €300 is du
 4. (c) meet juni in plaats van april, bij beide armen en met een nieuwe definitie van actief;
 5. (d) beslist op de beloonde arm;
 6. alle opdrachten onder (a) krijgen een prijsondergrens, en twee opdrachten samen een minimum van €4.000;
-7. wordt er niet geloot, dan gelden (c) en (d) voor alle deelnemers van 18 jaar en ouder.
+7. wordt er niet geloot, dan gelden (c) en (d) voor alle deelnemers van 18 jaar en ouder;
+8. scoort de beloonde arm significant lager, dan wacht de uitbetaling op een schriftelijk besluit van de investeerder, uiterlijk 1 september;
+9. bevestigd frauduleuze accounts tellen niet mee in (c), (d) en het gebruik in N.
 
 Daarnaast een open vraag aan de investeerder: sluit tranche 1 pas na het commercieel criterium, en wat gebeurt er met de €200.000 als er geen pilot komt? Het team vult dat niet in.
 
@@ -172,8 +174,8 @@ Zonder instemming op 1 maart zijn de voorwaarden van tranche 2 niet afgesproken,
 
 - Maand 1–6 kosten ca. €153.300: team €76.500, juridisch €30.000, onderzoek €8.000, campus €14.300, gratis laag €3.000 (3.000 MAU × €0,25 × 4 maanden, mei – augustus), pilotbeloningen €8.000, infrastructuur €6.000, pilotbeheerder €7.500. Restant tranche 1 eind augustus: ca. **€46.700**.
 - Beperkte tranche 2 (€180.000), maand 7–21: beschikbaar ca. €226.700, begroot ca. €221.400 (posten zoals het oude scenario 4, inclusief buffer €13.800), onbegroot ca. **€5.300**, voor juridisch en fiscaal. Start de commerciële kracht in maand 1 (€7.500), dan komt het tekort van ca. €2.200 uit de buffer van de beperkte tranche.
-- Zonder tranche 2 stoppen we uiterlijk op 1 september, met ca. €46.700 over.
-- **Eigen middelen.** Minimum €12.000 voor DPIA, advies advocaat, codereview en fraudesteekproef. Is de ronde op 8 maart niet gesloten, dan komen ook pilotbeheerder (€7.500) en pilotbeloningen (€8.000) uit eigen middelen: samen hoogstens ca. €27.500. Een deel van de fraudesteekproef zit in beide bedragen; de offertes geven het precieze bedrag. Is dat er niet, dan start de pilot niet.
+- **[U]** Zonder tranche 2 stoppen we uiterlijk op 1 september, met ca. €46.700 over.
+- **Eigen middelen.** Minimum €12.000 voor DPIA, advies advocaat, codereview en fraudesteekproef. Is de ronde op 8 maart niet gesloten, dan komen ook pilotbeheerder (€7.500), pilotbeloningen (€8.000), de aanvulling op de voorjaarscatalogus (€1.000) en de beloningen voor 16- en 17-jarigen (€250) uit eigen middelen: samen hoogstens ca. €28.750. Een deel van de fraudesteekproef zit in beide bedragen; de offertes geven het precieze bedrag. De statisticus wordt in januari betaald en zit nog niet in deze bedragen; ook daarvoor is een offerte nodig. Is dat er niet, dan start de pilot niet.
 - **Break-even [U].** 2.500 seats van €36 dekken ongeveer 27% van de kosten bij de beperkte tranche (ca. €13.840 per maand); bij €24 is dat ongeveer 15%. Break-even ligt daar bij ca. 9.300 seats van €36 of ca. 16.700 van €24, als klanten alle vier de periodes bestellen; bij twee periodes ongeveer het dubbele.
 
 ## 8. Wat er nog gebouwd moet worden
